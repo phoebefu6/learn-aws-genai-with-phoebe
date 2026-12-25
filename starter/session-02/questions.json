@@ -1,0 +1,62 @@
+[
+ {
+  "question": "What time do you open on Tuesday?",
+  "clinic": "Mill Lane",
+  "right_page": "opening-2026"
+ },
+ {
+  "question": "Are you open on Saturday?",
+  "clinic": "Harbour Street",
+  "right_page": "opening-2026"
+ },
+ {
+  "question": "How many hours before my blood test can I eat?",
+  "clinic": "Orchard Road",
+  "right_page": "blood-2026"
+ },
+ {
+  "question": "Can I drink water before my blood test?",
+  "clinic": "Mill Lane",
+  "right_page": "blood-2026"
+ },
+ {
+  "question": "Is there parking at the clinic?",
+  "clinic": "Mill Lane",
+  "right_page": "parking-mill"
+ },
+ {
+  "question": "Is there parking at the clinic?",
+  "clinic": "Orchard Road",
+  "right_page": "parking-orchard"
+ },
+ {
+  "question": "Is the parking free?",
+  "clinic": "Station View",
+  "right_page": "parking-station"
+ },
+ {
+  "question": "What do I bring to my first visit?",
+  "clinic": "Harbour Street",
+  "right_page": "first-visit"
+ },
+ {
+  "question": "When do I get my test results?",
+  "clinic": "Station View",
+  "right_page": "results"
+ },
+ {
+  "question": "Can I get an interpreter?",
+  "clinic": "Harbour Street",
+  "right_page": "interpreter"
+ },
+ {
+  "question": "Do you repair broken teeth?",
+  "clinic": "Orchard Road",
+  "right_page": null
+ },
+ {
+  "question": "Where can I leave my car?",
+  "clinic": "Orchard Road",
+  "right_page": "parking-orchard"
+ }
+]

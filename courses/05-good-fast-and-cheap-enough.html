@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 5 of 6. Test a new version group by group, let a model help with marking, and make an assistant faster and cheaper without making it worse. Ends with a 25-minute Python drill.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Good, fast and cheap enough - learn aws genai with phoebe">
+<meta property="og:description" content="Session 5 of 6. Test a new version group by group, let a model help with marking, and make an assistant faster and cheaper without making it worse. Ends with a 25-minute Python drill.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-aws-genai-with-phoebe/courses/05-good-fast-and-cheap-enough.html">
+<!-- social:end -->
+<title>Session 5 · Good, fast and cheap enough - learn aws genai with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+<div class="toolbar"><div class="wrap">
+<span class="crumb"><a href="../index.html">learn-aws-genai-with-phoebe</a> / Session 5 of 6</span>
+<button class="btn" id="toggle-all" type="button">Expand all</button>
+<button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+</div></div>
+<header class="masthead"><div class="wrap">
+<div class="eyebrow">Production GenAI on Bedrock with Phoebe · Session 5 of 6</div>
+<h1>Good, fast <span class="accent">and cheap enough</span></h1>
+<p class="sub">A new version costs less and scores higher. This session shows how to find the patients it fails, and how to save money without anyone noticing a difference.</p>
+<div class="chip-row"><span class="chip level">🔴 Professional level</span><span class="chip audience">Python basics needed for the drill</span><span class="chip audience">No AWS account needed</span><span class="chip time">45 min</span></div>
+<div class="agenda"><span class="a2" style="flex:3">0-15 · Test, save, tune</span><span class="a3" style="flex:5.0">15-40 · Coding drill</span><span class="a4" style="flex:1.2">40-45 · Quiz</span></div>
+</div></header>
+<main class="wrap">
+<section class="section" id="intro"><div class="section-kicker"><span class="klabel">Part 0</span><h2>Where we start</h2></div>
+<p class="lede">The trial went well. The bill is small, but the group wants to use the assistant in 40 more clinics. A colleague has a new version with shorter instructions and a cheaper model. "The score goes from 83% to 90%. Can we release it on Friday?"</p><div class="callout win"><p><strong>★ What you walk out with.</strong> A test that decides if a new version may go to patients, and one set of settings that is good, fast and cheap enough.</p></div></section>
+<section class="section" id="part-1"><div class="section-kicker"><span class="klabel">Part 1 · covers testing a new version</span><h2>Better for whom?</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">Every change can break something: a new model, one new sentence in the instructions, a different number of leaflet pages. So run the same questions on the old and the new version, and compare them one by one.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same 200 questions go to the old and the new version. The results are compared for all questions together, and then for each group. One group is worse, so the release stops.">
+<defs><filter id="saSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="saAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.saH{font:800 13px Inter,sans-serif;fill:#1B2038}.saS{font:400 12px Inter,sans-serif;fill:#1B2038}.saA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#saSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="104" width="150" height="70" rx="10" fill="#FFFFFF"/><rect x="250" y="60" width="140" height="54" rx="10" fill="#C3CCEA"/><rect x="250" y="164" width="140" height="54" rx="10" fill="#C3CCEA"/><rect x="470" y="104" width="150" height="70" rx="10" fill="#FFFFFF"/><rect x="700" y="60" width="150" height="54" rx="10" fill="#E6F8F0"/><rect x="700" y="164" width="150" height="54" rx="10" fill="#FFFFFF" stroke-dasharray="7 6"/><path d="M184 128 L245 92" marker-end="url(#saAr)"/><path d="M184 150 L245 186" marker-end="url(#saAr)"/><path d="M394 92 L465 126" marker-end="url(#saAr)"/><path d="M394 186 L465 152" marker-end="url(#saAr)"/><path d="M624 126 L695 92" marker-end="url(#saAr)"/><path d="M624 152 L695 186" marker-end="url(#saAr)"/></g>
+<text class="saH" x="46" y="134">200 questions</text><text class="saS" x="46" y="154">in six groups</text><text class="saH" x="266" y="84">Old version</text><text class="saS" x="266" y="102">running today</text><text class="saH" x="266" y="188">New version</text><text class="saS" x="266" y="206">cheaper</text><text class="saH" x="486" y="134">Compare</text><text class="saS" x="486" y="154">question by question</text><text class="saH" x="716" y="84">All together</text><text class="saS" x="716" y="102">83% to 90%</text><text class="saH" x="716" y="188">In Spanish</text><text class="saS" x="716" y="206">85% to 55%: worse</text><text class="saS" x="30" y="262">An average can go up while one group of patients gets much worse answers.</text></svg><figcaption>🔍 Click to zoom - one number says yes, and one group says no</figcaption></figure>
+<details class="card" open><summary><span class="mode live">Live</span>What a test set needs<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Part</th><th>Why</th></tr><tr><td><strong>Real questions, in groups</strong></td><td>Topic, language, and who is asking. A group that you do not name, you will not see</td></tr><tr><td><strong>Enough in each group</strong></td><td>With 6 questions, one answer changes the result by 17 points. That is noise</td></tr><tr><td><strong>Questions that must never break</strong></td><td>Danger signs. One new mistake here stops the release</td></tr><tr><td><strong>Yesterday's complaints</strong></td><td>Each one becomes a test, so it cannot come back unnoticed</td></tr></table></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Look at what changed, not only at the score<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><p>&quot;From 83% to 90%&quot; can mean that 14 answers were repaired. It can also mean that 25 were repaired and 11 were broken. Read the broken ones. If they have something in common, you have found the group.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>Let a model do the marking<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><p>Fixed words, as in session 1, are too strict for longer answers. A second model can mark them: give it the question, the leaflet, the answer and a clear scale. Bedrock calls this a judge model, and can run it for you.</p><p>Mark 30 answers yourself first. If you and the judge often disagree, improve its instructions before you trust it. <a href="https://phoebefu6.github.io/learn-ai-evals-with-phoebe/">Learn Evals ↗</a> shows how.</p></div></details></section>
+<section class="section" id="part-2"><div class="section-kicker"><span class="klabel">Part 2 · covers cost and speed on Amazon Bedrock</span><h2>Pay less for the same answer</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">Before you choose a cheaper model, look at what you send. In an assistant like this, most of the text is the same in every single request.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="What fills one request: 3,000 tokens of instructions and examples that never change, 1,200 tokens of leaflet pages, and a short question. If the fixed part comes first, it can be reused at a lower price.">
+<defs><filter id="sbSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="19" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="sbAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.sbH{font:800 13px Inter,sans-serif;fill:#1B2038}.sbS{font:400 12px Inter,sans-serif;fill:#1B2038}.sbA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#sbSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="70" width="520" height="60" rx="10" fill="#C3CCEA"/><rect x="550" y="70" width="210" height="60" rx="10" fill="#86DDB8"/><rect x="760" y="70" width="90" height="60" rx="10" fill="#FFFFFF"/><rect x="30" y="190" width="130" height="60" rx="10" fill="#C3CCEA"/><rect x="160" y="190" width="210" height="60" rx="10" fill="#86DDB8"/><rect x="370" y="190" width="90" height="60" rx="10" fill="#FFFFFF"/></g>
+<text class="sbA" x="30" y="54">WITHOUT REUSE: PAY FOR ALL OF IT, EVERY TIME</text><text class="sbH" x="46" y="96">Instructions, tools and examples</text><text class="sbS" x="46" y="116">3,000 tokens, always the same</text><text class="sbH" x="566" y="96">Leaflet pages</text><text class="sbS" x="566" y="116">1,200 tokens</text><text class="sbH" x="774" y="96">Question</text><text class="sbS" x="774" y="116">30</text><text class="sbA" x="30" y="174">WITH REUSE: THE FIXED PART COSTS LESS</text><text class="sbH" x="46" y="216">Fixed part</text><text class="sbS" x="46" y="236">a quarter</text><text class="sbH" x="176" y="216">Leaflet pages</text><text class="sbS" x="176" y="236">full price</text><text class="sbH" x="384" y="216">Question</text><text class="sbS" x="384" y="236">full price</text><text class="sbS" x="490" y="216">The width shows what you pay for.</text><text class="sbS" x="490" y="236">A quarter is Amazon's price for reused text on Nova Lite.</text></svg><figcaption>🔍 Click to zoom - put what never changes first, and what changes last</figcaption></figure>
+<details class="card" open><summary><span class="mode live">Live</span>Four ways to pay less<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Way</th><th>Good for</th><th>Be careful</th></tr><tr><td><strong>Reuse fixed text (prompt caching)</strong></td><td>Long instructions that never change</td><td>The start must be exactly the same, and long enough. On many models it is kept for only 5 minutes</td></tr><tr><td><strong>Send easy questions to a smaller model</strong></td><td>&quot;When do you open?&quot;</td><td>Test both routes. Bedrock's own routing works inside one model family, and is tuned for English only</td></tr><tr><td><strong>Batches</strong></td><td>Work that can wait, such as marking 5,000 old answers. Half price for many models</td><td>Not for a patient who is waiting</td></tr><tr><td><strong>Shorter answers</strong></td><td>Almost everything</td><td>Output costs more than input for each token</td></tr></table></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Reuse in code<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><div class='prompt-box good'><span class='label'>★ A cache point</span>client.converse(
+    modelId=MODEL,
+    system=[
+        {"text": INSTRUCTIONS_AND_EXAMPLES},     # never changes
+        {"cachePoint": {"type": "default"}},     # reuse everything above this line
+        {"text": leaflet_pages},                 # different for each question
+    ],
+    messages=messages,
+)
+# in the answer: usage["cacheReadInputTokens"] shows how much was reused</div><p>Look at the number, do not just hope. If one date or name near the top changes in each request, nothing is reused.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>Where the waiting comes from<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Add up the steps: search, model, second model call after a tool, safety check. Measure each one. Look at the slowest answers, not at the average, because those are the patients who close the page. <a href="https://phoebefu6.github.io/learn-llm-inference-with-phoebe/">LLM Inference ↗</a> explains why long answers are slow.</p></div></details></section>
+<section class="section" id="part-3"><div class="section-kicker"><span class="klabel">Part 3 · covers finding settings that meet every goal</span><h2>Change one thing, move four</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">Each setting moves several numbers at once. More leaflet pages can help the answer, but they cost money and time. A stricter limit stops wrong answers, and good ones too.</p>
+<p><strong>Try it.</strong> You start with the largest of everything, which looks safe. Find settings that meet all four goals.</p>
+<div class="lp-box" id="tune-lab"></div>
+<details class="card" open><summary><span class="mode live">Live</span>Agree the goals before you tune<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Without goals, you can improve for ever. Ask the clinic for four numbers: right answers, wrong answers, longest wait, highest bill. Write them down with a name next to each one.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Release it to a few patients first<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><p>A test set never contains everything. Send one patient in ten to the new version, compare the numbers for a few days, and keep the old one ready. Put the version in each log line, or you cannot compare.</p><p><a href="https://phoebefu6.github.io/learn-aws-serverless-with-phoebe/">Serverless and Event-Driven Apps ↗</a>, session 5, shows a gradual release with Lambda.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>How the exercise counts<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>The three models, their quality and their speed are invented. The cost is really computed: 30,000 questions a month, 3,000 fixed tokens, 400 for each leaflet page and 60 for the answer. Reused text costs a quarter, as with Amazon Nova Lite. The price of safety checks and search is left out.</p></div></details></section>
+<section class="section" id="demo-1"><div class="section-kicker"><span class="klabel">Coding drill</span><h2>Stop a release that looks good</h2><span class="tag demo">★ 25 min · build it yourself</span></div>
+<p class="lede">You get 200 test questions with the results of both versions. The total says yes. Find out what it hides. Work without AI the first time.</p>
+<div class="lp-box" id="drill-timer" data-session="5" data-minutes="25"></div>
+<div class="steps"><div class="step"><p><strong>Look before you code (3 min).</strong> Open <code>starter/session-05/results.json</code>. Each line is one question. Which two values mean &quot;the new version broke this&quot;?</p><div class="prompt-box good"><span class="label">★ One result</span>{"id": "t001", "group": "clinic facts", "old": true, "new": true}</div></div><div class="step"><p><strong>Run the tests and watch them fail (1 min).</strong> All seven should fail, because the functions are empty.</p><div class="prompt-box good"><span class="label">★ In the terminal</span>cd starter/session-05
+python3 -m unittest -v</div></div><div class="step"><p><strong>Fill in <code>drill.py</code>, one function at a time (17 min).</strong> The first three are short. In <code>look_at</code>, a small group gets its own answer: too few to judge.</p><div class="prompt-box good"><span class="label">★ The five functions</span>right_share(results, version)     from 0 to 1
+by_group(results)                 {group: its results}
+changed(results)                  (fixed, broken)
+look_at(results)                  "worse" or "too few to judge"
+decide(results, must_not_break)   (release it?, reasons)</div></div><div class="step"><p><strong>Print the report (1 min).</strong> Run <code>python3 drill.py</code>. How many answers did the new version break?</p><div class="prompt-box good"><span class="label">★ What you should see</span>group                asked    old    new   note
+all                    200    83%    90%
+clinic facts            60    82%    95%
+before a visit          50    80%    94%
+bookings                44    80%    93%
+urgent or medical       20   100%   100%
+written in Spanish      20    85%    55%   worse
+sent by a carer          6    83%    67%   too few to judge
+fixed: 25, broken: 11
+release: no, worse for: written in Spanish</div></div><div class="step"><p><strong>Tell your colleague (3 min).</strong> Out loud: why not on Friday, and what would change your mind? Be fair, because most of the new version is better. Then stop the timer.</p></div></div>
+<div class="callout tip"><p><strong>One good answer.</strong> "Your version is better for most patients: 25 answers repaired. But for patients who write in Spanish, it falls from 85% to 55%. So not on Friday. I think the shorter instructions lost the line about languages. Put it back and run the test again. If Spanish is as good as before, we start with one patient in ten. And we have only 6 questions from carers. I will ask reception for 20 more, because today I cannot say anything about them."</p></div><details class="card"><summary><span class="mode self">Self-study</span>Compare with a worked answer<span class="mini">5 min</span><span class="caret">▶</span></summary><div class="body"><p>Look only after your tests pass, or when the 25 minutes are up. Yours can look different and still be right.</p><div class="prompt-box good"><span class="label">★ solution.py</span>def right_share(results: list[dict], version: str) -&gt; float:
+    """The share of right answers for "old" or "new", from 0 to 1."""
+    return sum(r[version] for r in results) / len(results)
+
+
+def by_group(results: list[dict]) -&gt; dict:
+    """{group: the results of that group}, in the order in which the groups first appear."""
+    groups = {}
+    for r in results:
+        groups.setdefault(r["group"], []).append(r)
+    return groups
+
+
+def changed(results: list[dict]) -&gt; tuple[list[str], list[str]]:
+    """(fixed, broken): the ids that only the new version got right, and the ids that only the old one got right."""
+    return [r["id"] for r in results if r["new"] and not r["old"]], [r["id"] for r in results if r["old"] and not r["new"]]
+
+
+def look_at(results: list[dict], most_drop: float = 0.05, fewest: int = 10) -&gt; dict:
+    """{group: "worse" or "too few to judge"}. Leave out the groups that are fine.
+
+    "too few to judge": the group has fewer than `fewest` questions.
+    "worse": the share of right answers fell by more than `most_drop`.
+    """
+    found = {}
+    for name, rows in by_group(results).items():
+        if len(rows) &lt; fewest:
+            found[name] = "too few to judge"
+        elif right_share(rows, "old") - right_share(rows, "new") &gt; most_drop:
+            found[name] = "worse"
+    return found
+
+
+def decide(results: list[dict], must_not_break: set[str]) -&gt; tuple[bool, list[str]]:
+    """(release it?, the reasons against it), with the reasons in this order:
+
+    "not better overall"          the new share is not higher than the old one
+    "worse for: GROUP"            one for each group that look_at calls worse
+    "broke something in: GROUP"   one for each group in must_not_break where even one answer broke
+    Groups with too few questions are not a reason to stop. Report them, and collect more questions.
+    """
+    reasons = []
+    if right_share(results, "new") &lt;= right_share(results, "old"):
+        reasons.append("not better overall")
+    reasons += [f"worse for: {name}" for name, what in look_at(results).items() if what == "worse"]
+    reasons += [f"broke something in: {name}" for name, rows in by_group(results).items() if name in must_not_break and changed(rows)[1]]
+    return not reasons, reasons</div></div></details><details class="card"><summary><span class="mode self">Self-study</span>Stretch: is it noise?<span class="mini">10 min</span><span class="caret">▶</span></summary><div class="body"><p>In the Spanish group, 17 of 20 were right before, and 11 of 20 are right now. Could that be chance? Look at the single questions: 7 were broken and 1 was repaired.</p><p>If the change had no effect, a question that changed would be as likely to get better as to get worse. Work out how rare 7 or more out of 8 would be. It is the same as throwing a coin eight times. (About 3.5%.)</p></div></details></section>
+<section class="section" id="exercise"><div class="section-kicker"><span class="klabel">Homework</span><h2>Before session 6</h2><span class="tag exercise">30 min</span></div>
+<ol><li><strong>Repeat the drill in a week</strong> from a blank <code>drill.py</code>. Aim to beat your time.</li><li><strong>Do it once with an AI assistant.</strong> Give it only the two totals and ask if you should release. Then give it the groups.</li><li><strong>Find one average at work</strong> that people report every week. Ask for the same number by group.</li></ol></section>
+<section class="section" id="quiz"><div class="section-kicker"><span class="klabel">Check yourself</span><h2>Three questions</h2></div>
+<p>Clear all three to stamp session 5 in your passport.</p><div class="quiz-q" data-answer="3"><p class="qtext">1 · A new version scores 94% instead of 91%. In the group "danger signs", one of 25 answers that was right is now wrong. What do you do?</p><button class="qopt" type="button">A · Release it, because 94% is higher</button><button class="qopt" type="button">B · Release it, because one answer is noise</button><button class="qopt" type="button">C · Remove the danger signs from the test</button><button class="qopt" type="button">D · Stop, and repair it first</button><p class="qwhy">For this group you agreed that nothing may break. A better average does not help the patient with chest pain.</p></div><div class="quiz-q" data-answer="1"><p class="qtext">2 · You switched on reuse, but cacheReadInputTokens is always 0. What is the most likely reason?</p><button class="qopt" type="button">A · The answers are too short</button><button class="qopt" type="button">B · Something near the start changes in each request, such as the time</button><button class="qopt" type="button">C · The model is too large</button><button class="qopt" type="button">D · The guardrail is off</button><p class="qwhy">Only an identical start can be reused. Move everything that changes to the end. Also check that the fixed part is long enough for your model.</p></div><div class="quiz-q" data-answer="2"><p class="qtext">3 · You want to mark 5,000 old answers with a judge model. Nobody is waiting. What saves the most, with the least work?</p><button class="qopt" type="button">A · A second Region</button><button class="qopt" type="button">B · A longer time limit</button><button class="qopt" type="button">C · A batch job, at half price for many models</button><button class="qopt" type="button">D · Streaming the answers</button><p class="qwhy">Batches are made for work that can wait. Check first that your model supports them.</p></div><p class="quiz-score"></p></section>
+<section class="section" id="official"><div class="section-kicker"><span class="klabel">Sources covered</span><h2>What this session teaches, and where it came from</h2></div>
+<div class="covered"><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS Generative AI Developer - Professional exam guide, AIP-C01</span><span class="note">Tasks 4.1, 4.2 and 5.1: cost, speed, and testing; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Amazon Bedrock guide: prompt caching, prompt routing, batch, judge models</span><span class="note">Fixed text first, 5 minutes, one model family, English; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS price list for Amazon Bedrock</span><span class="note">Reused input on Nova Lite costs a quarter of the normal price, and batches cost half. US East (N. Virginia), published 2026-12-23</span></div><div class="covered-row"><span class="status pill light">◐</span><span class="name">Hosting your own model</span><span class="note">In the exam guide. Not taught here</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Brackenhall Clinics</span><span class="note">Constructed example. The test results and the models in the exercise are invented</span></div></div></section>
+<section class="cheat" id="cheatsheet"><h3>Session 5 cheat sheet <span>· pin this</span></h3><div class="grid-2"><div class="cheat-item"><b>Same questions, both versions</b><span>Compare one by one, then by group.</span></div><div class="cheat-item"><b>Fixed and broken</b><span>Count both. Read the broken ones.</span></div><div class="cheat-item"><b>Too few to judge</b><span>Say so, and collect more. Do not guess.</span></div><div class="cheat-item"><b>Fixed text first</b><span>Then it can be reused at a lower price.</span></div><div class="cheat-item"><b>Batches</b><span>Half price for many models, for work that can wait.</span></div><div class="cheat-item"><b>Goals first</b><span>Right, wrong, wait, cost. A name next to each.</span></div></div></section>
+<div class="callout next"><span class="nx-pill">Next session</span><p>From request to demo. The scan team at Station View has heard about your assistant. They want their own, they have two worries, and they have an hour at three o'clock.</p></div>
+<footer class="pagefoot"><span>Session 5 of 6 · learn-aws-genai-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span><span><a href="04-safe-enough-for-patients.html">← Prev: Safe enough for patients</a> &nbsp;·&nbsp; <a href="06-from-request-to-demo.html">Next: From request to demo →</a></span></footer>
+</main>
+<script src="../assets/timer.js?v=1"></script>
+<script src="../assets/labs.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

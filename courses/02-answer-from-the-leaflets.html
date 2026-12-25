@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 2 of 6. Answer from a clinic's own leaflets: labels for clinic and date, a search, a visible source, and an honest "I do not know". Ends with a 25-minute Python drill.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Answer from the leaflets - learn aws genai with phoebe">
+<meta property="og:description" content="Session 2 of 6. Answer from a clinic's own leaflets: labels for clinic and date, a search, a visible source, and an honest "I do not know". Ends with a 25-minute Python drill.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-aws-genai-with-phoebe/courses/02-answer-from-the-leaflets.html">
+<!-- social:end -->
+<title>Session 2 · Answer from the leaflets - learn aws genai with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+<div class="toolbar"><div class="wrap">
+<span class="crumb"><a href="../index.html">learn-aws-genai-with-phoebe</a> / Session 2 of 6</span>
+<button class="btn" id="toggle-all" type="button">Expand all</button>
+<button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+</div></div>
+<header class="masthead"><div class="wrap">
+<div class="eyebrow">Production GenAI on Bedrock with Phoebe · Session 2 of 6</div>
+<h1>Answer <span class="accent">from the leaflets</span></h1>
+<p class="sub">A model does not know your clinic. This session shows how to give it the right page, keep it away from old ones, and show the patient where the answer came from.</p>
+<div class="chip-row"><span class="chip level">🔴 Professional level</span><span class="chip audience">Python basics needed for the drill</span><span class="chip audience">No AWS account needed</span><span class="chip time">45 min</span></div>
+<div class="agenda"><span class="a2" style="flex:3">0-15 · Label, search, show</span><span class="a3" style="flex:5.0">15-40 · Coding drill</span><span class="a4" style="flex:1.2">40-45 · Quiz</span></div>
+</div></header>
+<main class="wrap">
+<section class="section" id="intro"><div class="section-kicker"><span class="klabel">Part 0</span><h2>Where we start</h2></div>
+<p class="lede">Brackenhall has 200 leaflets. Some are old, and some are for one clinic only. In a test, the assistant told a patient not to eat for 6 hours before a blood test. That was in a leaflet from 2024. Today the rule is 8 hours. The nurse who found it asks: "Where did it get that?" Nobody can say.</p><div class="callout win"><p><strong>★ What you walk out with.</strong> A tested search that never uses an old leaflet or another clinic's, always shows its source, and says so when it does not know.</p></div></section>
+<section class="section" id="part-1"><div class="section-kicker"><span class="klabel">Part 1 · covers finding the right text before the model answers</span><h2>Right words, wrong page</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">A model does not know your leaflets. So you find the right page first, and give it to the model with the question. This is called retrieval-augmented generation, or RAG. The model then only has to read, not to remember.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The question goes to a search over labelled leaflet pages. Pages from another clinic or with old dates are removed first. The best pages go to the model together with the question. The answer comes back with its source. If no page fits, the patient hears: I do not know.">
+<defs><filter id="saSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="saAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.saH{font:800 13px Inter,sans-serif;fill:#1B2038}.saS{font:400 12px Inter,sans-serif;fill:#1B2038}.saA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#saSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="90" width="130" height="66" rx="10" fill="#FFFFFF"/><rect x="220" y="90" width="150" height="66" rx="10" fill="#C3CCEA"/><rect x="430" y="90" width="150" height="66" rx="10" fill="#C3CCEA"/><rect x="640" y="90" width="200" height="66" rx="10" fill="#86DDB8"/><rect x="430" y="214" width="150" height="50" rx="10" fill="#FFFFFF" stroke-dasharray="7 6"/><path d="M164 123 L215 123" marker-end="url(#saAr)"/><path d="M374 123 L425 123" marker-end="url(#saAr)"/><path d="M584 123 L635 123" marker-end="url(#saAr)"/><path d="M505 160 L505 209" marker-end="url(#saAr)" stroke-dasharray="7 6"/></g>
+<text class="saH" x="46" y="118">Question</text><text class="saS" x="46" y="138">and the clinic</text><text class="saH" x="236" y="118">Check labels</text><text class="saS" x="236" y="138">clinic and dates</text><text class="saH" x="446" y="118">Search</text><text class="saS" x="446" y="138">best pages first</text><text class="saH" x="656" y="118">Model</text><text class="saS" x="656" y="138">answers from these pages</text><text class="saH" x="446" y="236">I do not know</text><text class="saS" x="446" y="254">and a phone number</text><text class="saA" x="518" y="190">NOTHING FITS</text><text class="saA" x="30" y="60">EVERY QUESTION</text><text class="saS" x="656" y="182">shows the leaflet and its date</text></svg><figcaption>🔍 Click to zoom - labels first, search second, model last</figcaption></figure>
+<p><strong>Try it.</strong> Four patients ask a question. Every page that the search finds contains the right words. Switch the checks on, one at a time.</p>
+<div class="lp-box" id="search-lab"></div>
+<details class="card" open><summary><span class="mode live">Live</span>Three labels for every page<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Label</th><th>Question it answers</th><th>Without it</th></tr><tr><td><strong>Clinic</strong></td><td>Is this page for this patient?</td><td>Mill Lane patients look for a car park that is not there</td></tr><tr><td><strong>Valid from, valid to</strong></td><td>Is it true today?</td><td>Last year's rule wins, because it uses the same words</td></tr><tr><td><strong>Title and version</strong></td><td>Where did this come from?</td><td>Nobody can check the answer</td></tr></table><p>The label must come from the person who owns the leaflet. Do not let the model guess a date from the text.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Remove first, then choose the best<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Suppose the three best matches are all old. If you choose three and then check the dates, nothing is left, although the right page was number four. Check the labels first, then take the best.</p></div></details></section>
+<section class="section" id="part-2"><div class="section-kicker"><span class="klabel">Part 2 · covers Knowledge Bases on Amazon Bedrock</span><h2>Let AWS do the search?</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">Bedrock Knowledge Bases do this work for you. They read your files, cut them into pieces, and search by meaning. So "Where can I leave my car?" can find a page that only says "parking".</p>
+<figure class="zoomable"><svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two moments. Before: leaflets are cut into pages, each piece is turned into numbers and stored with its labels. During a question: the question is turned into numbers too, and the nearest pieces are found.">
+<defs><filter id="sbSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="sbAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.sbH{font:800 13px Inter,sans-serif;fill:#1B2038}.sbS{font:400 12px Inter,sans-serif;fill:#1B2038}.sbA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#sbSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="56" width="150" height="60" rx="10" fill="#FFFFFF"/><rect x="250" y="56" width="150" height="60" rx="10" fill="#C3CCEA"/><rect x="470" y="56" width="150" height="60" rx="10" fill="#C3CCEA"/><rect x="690" y="56" width="160" height="60" rx="10" fill="#86DDB8"/><path d="M184 86 L245 86" marker-end="url(#sbAr)"/><path d="M404 86 L465 86" marker-end="url(#sbAr)"/><path d="M624 86 L685 86" marker-end="url(#sbAr)"/><rect x="30" y="196" width="150" height="60" rx="10" fill="#FFFFFF"/><rect x="250" y="196" width="150" height="60" rx="10" fill="#C3CCEA"/><rect x="690" y="196" width="160" height="60" rx="10" fill="#FFFFFF"/><path d="M184 226 L245 226" marker-end="url(#sbAr)"/><path d="M404 226 L560 226"/><path d="M560 226 L685 226" marker-end="url(#sbAr)"/><path d="M770 120 L770 191" marker-end="url(#sbAr)"/></g>
+<text class="sbA" x="30" y="40">WHEN A LEAFLET CHANGES</text><text class="sbH" x="46" y="82">Leaflet</text><text class="sbS" x="46" y="102">PDF or web page</text><text class="sbH" x="266" y="82">Cut into pieces</text><text class="sbS" x="266" y="102">a few sentences</text><text class="sbH" x="486" y="82">Turn into numbers</text><text class="sbS" x="486" y="102">for the meaning</text><text class="sbH" x="706" y="82">Store</text><text class="sbS" x="706" y="102">numbers and labels</text><text class="sbA" x="30" y="180">WHEN A PATIENT ASKS</text><text class="sbH" x="46" y="222">Question</text><text class="sbS" x="46" y="242">plain text</text><text class="sbH" x="266" y="222">Turn into numbers</text><text class="sbS" x="266" y="242">the same way</text><text class="sbH" x="706" y="222">Nearest pieces</text><text class="sbS" x="706" y="242">with their source</text><text class="sbA" x="440" y="214">COMPARE</text></svg><figcaption>🔍 Click to zoom - the top row runs when a leaflet changes, the bottom row runs for each question</figcaption></figure>
+<details class="card"><summary><span class="mode live">Live</span>Managed, or your own storage?<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Choice</th><th>You get</th><th>You give up</th></tr><tr><td><strong>Managed knowledge base</strong></td><td>AWS runs storage, search and ranking. It searches by words and by meaning</td><td>Some control over how it searches</td></tr><tr><td><strong>Your own storage</strong></td><td>You choose it, for example OpenSearch, Aurora or S3 Vectors</td><td>You pay for it and look after it</td></tr><tr><td><strong>Search in your own code</strong></td><td>Easy to read and test</td><td>Only good for a few pages</td></tr></table><p>AWS recommends the managed one. S3 Vectors is made for low cost, but with a knowledge base it searches by meaning only, not by exact words.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Labels in a knowledge base<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><p>Next to each leaflet in S3 you put a small file with its labels. For <code>opening.pdf</code>, it is called <code>opening.pdf.metadata.json</code>. Dates are numbers here, because the comparison needs numbers.</p><div class='prompt-box good'><span class='label'>★ opening.pdf.metadata.json</span>{
+  "metadataAttributes": {
+    "clinic": "Mill Lane",
+    "valid_from": 20260901,
+    "valid_to": 20270228
+  }
+}</div><div class='prompt-box good'><span class='label'>★ Search with the labels</span>client.retrieve(
+    knowledgeBaseId=KB,
+    retrievalQuery={"text": question},
+    retrievalConfiguration={"vectorSearchConfiguration": {
+        "numberOfResults": 3,
+        "filter": {"andAll": [
+            {"in": {"key": "clinic", "value": [clinic, "all"]}},
+            {"lessThanOrEquals": {"key": "valid_from", "value": 20270111}},
+            {"greaterThanOrEquals": {"key": "valid_to", "value": 20270111}},
+        ]},
+    }},
+)</div><p>A leaflet with no end date still needs a <code>valid_to</code>, such as 99991231. Without the label, the filter leaves it out.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>When a leaflet changes<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>A new file in S3 does nothing until the knowledge base has read it again. This is called a sync, and you have to start it, or schedule it. If you delete a leaflet, sync again too. Then ask one question that only the new leaflet can answer.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>How to cut, and how to rank<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p><a href="https://phoebefu6.github.io/learn-rag-with-phoebe/">Learn RAG ↗</a> goes deeper: how to cut long texts, how to compare two searches, and how to rank the results again.</p></div></details></section>
+<section class="section" id="part-3"><div class="section-kicker"><span class="klabel">Part 3 · covers answers with a source</span><h2>Show it, or say you do not know</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">A patient cannot see if an answer is right. But they can see "Opening times, valid from 1 September 2026", and open it. The source also helps you: when an answer is wrong, you know which leaflet to look at.</p>
+<details class="card" open><summary><span class="mode live">Live</span>Instructions that keep the model on the page<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><div class='prompt-box good'><span class='label'>★ System prompt</span>Answer only from the leaflets below.
+If the answer is not there, say: "I do not know. Reception can help you: 555-0100."
+Do not add advice. Use short sentences.</div><p>This helps, but it is a request, not a lock. The model can still add something. In session 4 you check the answer after it is written.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Let your code add the source<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Do not ask the model to write the source. It can invent a title that sounds right. Your code knows which page it sent, so your code adds the title and the date.</p></div></details>
+<div class="callout example"><span class="ex-pill">Real world</span><p><strong>&quot;I do not know&quot; is worth collecting.</strong> Each one is a question that no leaflet answers. Give the list to the clinic once a week. After a month, they know which leaflet to write next.</p></div>
+<details class="card"><summary><span class="mode self">Self-study</span>Who may read which page?<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Labels can also protect. If some pages are only for staff, the filter must use the role from the sign-in, never something the user typed. Otherwise anyone can ask for the staff pages.</p></div></details></section>
+<section class="section" id="demo-1"><div class="section-kicker"><span class="klabel">Coding drill</span><h2>Find the page a person would choose</h2><span class="tag demo">★ 25 min · build it yourself</span></div>
+<p class="lede">You get 19 leaflet pages and 12 questions. Two leaflets have old versions, and one starts in March. Write the search in plain Python, so that you can see each step. Work without AI the first time.</p>
+<div class="lp-box" id="drill-timer" data-session="2" data-minutes="25"></div>
+<div class="steps"><div class="step"><p><strong>Look before you code (3 min).</strong> Open <code>starter/session-02/leaflets.json</code>. Find the three pages about opening times. Today is 11 January 2027. Which one is right?</p><div class="prompt-box good"><span class="label">★ One page</span>{"id": "opening-2026", "title": "Opening times", "clinic": "all",
+ "valid_from": "2026-09-01", "valid_to": "2027-02-28", "text": "Opening times. All four clinics open on ..."}</div></div><div class="step"><p><strong>Run the tests and watch them fail (1 min).</strong> All seven should fail, because the functions are empty.</p><div class="prompt-box good"><span class="label">★ In the terminal</span>cd starter/session-02
+python3 -m unittest -v</div></div><div class="step"><p><strong>Fill in <code>drill.py</code>, one function at a time (17 min).</strong> Start with <code>words</code>. In <code>find</code>, remove the pages that are not allowed before you choose the best ones. One test checks exactly that.</p><div class="prompt-box good"><span class="label">★ The five functions</span>words(text)                     the words that matter
+allowed(page, clinic, today)    right clinic, right dates
+score(question, page)           share of the question's words on the page
+find(question, pages, clinic, today)   allowed first, then the best
+answer(found)                   the text and its source, or "I do not know"</div></div><div class="step"><p><strong>Print the report (1 min).</strong> Run <code>python3 drill.py</code>. One question is still wrong. Why?</p><div class="prompt-box good"><span class="label">★ What you should see</span>question                                        words                    words and labels
+What time do you open on Tuesday?             opening-2025 (wrong)     opening-2026
+Are you open on Saturday?                     opening-2025 (wrong)     opening-2026
+How many hours before my blood test can I eat?blood-2024 (wrong)       blood-2026
+Can I drink water before my blood test?       blood-2026               blood-2026
+Is there parking at the clinic?               parking-harbour (wrong)  parking-mill
+Is there parking at the clinic?               parking-harbour (wrong)  parking-orchard
+Is the parking free?                          parking-orchard (wrong)  parking-station
+What do I bring to my first visit?            first-visit              first-visit
+When do I get my test results?                results                  results
+Can I get an interpreter?                     interpreter              interpreter
+Do you repair broken teeth?                   do not know              do not know
+Where can I leave my car?                     scan-2026 (wrong)        do not know (wrong)
+right: words 5 of 12, words and labels 11 of 12</div></div><div class="step"><p><strong>Explain it to the nurse (3 min).</strong> Out loud: where did the 6 hours come from, and why can it not happen again? Then stop the timer.</p></div></div>
+<div class="callout tip"><p><strong>One good answer.</strong> "It read a leaflet from 2024. The words matched, and nothing checked the date. Now every page has a clinic and dates, and old pages are removed before the search. Each answer also shows its leaflet, so you can check it yourself. If you change a rule, please give me the new leaflet and the day it starts."</p></div><div class="callout tip"><p><strong>About the car.</strong> "Where can I leave my car?" and "Free parking behind the clinic" share no words. This is why knowledge bases search by meaning. And notice what happened: the assistant said "I do not know", which is a much better mistake than a wrong page.</p></div><details class="card"><summary><span class="mode self">Self-study</span>Compare with a worked answer<span class="mini">5 min</span><span class="caret">▶</span></summary><div class="body"><p>Look only after your tests pass, or when the 25 minutes are up. Yours can look different and still be right.</p><div class="prompt-box good"><span class="label">★ solution.py</span>def words(text: str) -&gt; set[str]:
+    """The words that matter: lower case, letters and digits only, without the words in SKIP."""
+    return set(re.findall(r"[a-z0-9]+", text.lower())) - SKIP
+
+
+def allowed(page: dict, clinic: str, today: str) -&gt; bool:
+    """May this patient see this page today?
+
+    The page must be for this clinic or for "all". Today must not be before valid_from or after valid_to.
+    valid_to can be None, which means the page has no end date. Dates are text, like 2027-01-11, and compare correctly.
+    """
+    return page["clinic"] in ("all", clinic) and page["valid_from"] &lt;= today and (page["valid_to"] is None or today &lt;= page["valid_to"])
+
+
+def score(question: str, page: dict) -&gt; float:
+    """The share of the question's words that are also on the page, from 0 to 1. 0 if the question has no words left."""
+    asked = words(question)
+    return len(asked &amp; words(page["text"])) / len(asked) if asked else 0.0
+
+
+def find(question: str, pages: list[dict], clinic: str, today: str, top: int = 3, least: float = 0.5) -&gt; list[dict]:
+    """The best pages this patient may see: at most `top`, best first, none with a score below `least`.
+
+    Remove the pages that are not allowed BEFORE you take the best ones. If two pages score the same, keep their order.
+    """
+    seen = [page for page in pages if allowed(page, clinic, today) and score(question, page) &gt;= least]
+    return sorted(seen, key=lambda page: -score(question, page))[:top]
+
+
+def answer(found: list[dict]) -&gt; dict:
+    """What the patient sees: {"text": ..., "source": ...}
+
+    The text of the best page, and a source such as "Opening times, valid from 2026-09-01".
+    With no page: the text UNKNOWN, and None as the source.
+    """
+    if not found:
+        return {"text": UNKNOWN, "source": None}
+    return {"text": found[0]["text"], "source": f"{found[0]['title']}, valid from {found[0]['valid_from']}"}</div></div></details><details class="card"><summary><span class="mode self">Self-study</span>Stretch: a page that is almost right<span class="mini">10 min</span><span class="caret">▶</span></summary><div class="body"><p>Ask: &quot;How much does an ultrasound scan cost?&quot; The search finds the page about ultrasound scans, with a good score. But the page says nothing about the price.</p><p>So a good match is not proof that the answer is there. Write down two ways to notice this. One is in the instructions above, and one comes in session 4.</p></div></details></section>
+<section class="section" id="exercise"><div class="section-kicker"><span class="klabel">Homework</span><h2>Before session 3</h2><span class="tag exercise">30 min</span></div>
+<ol><li><strong>Repeat the drill in a week</strong> from a blank <code>drill.py</code>. Aim to beat your time.</li><li><strong>Do it once with an AI assistant.</strong> Check if it removes old pages before or after it takes the best three.</li><li><strong>Choose ten documents at work.</strong> Can you tell who owns each one, and until when it is valid? If not, no search will save you.</li></ol></section>
+<section class="section" id="quiz"><div class="section-kicker"><span class="klabel">Check yourself</span><h2>Three questions</h2></div>
+<p>Clear all three to stamp session 2 in your passport.</p><div class="quiz-q" data-answer="1"><p class="qtext">1 · The three best matches are all out of date. The right page is number four. What went wrong?</p><button class="qopt" type="button">A · The model is too small</button><button class="qopt" type="button">B · The dates were checked after the best three were chosen</button><button class="qopt" type="button">C · The question was too short</button><button class="qopt" type="button">D · The leaflet needs more words</button><p class="qwhy">Remove the pages that are not allowed first. Then the right page is number one, and it cannot be pushed out by old ones.</p></div><div class="quiz-q" data-answer="3"><p class="qtext">2 · A new leaflet is in S3, but the assistant still gives the old answer. What do you check first?</p><button class="qopt" type="button">A · The size of the model</button><button class="qopt" type="button">B · The temperature</button><button class="qopt" type="button">C · The patient's browser</button><button class="qopt" type="button">D · If the knowledge base has read the files again, and the dates of the old page</button><p class="qwhy">A knowledge base only knows what it has read in its last sync. And as long as the old page has no end date, it is still allowed.</p></div><div class="quiz-q" data-answer="0"><p class="qtext">3 · Who should write the source under an answer?</p><button class="qopt" type="button">A · Your code, from the page it sent to the model</button><button class="qopt" type="button">B · The model, because it wrote the answer</button><button class="qopt" type="button">C · The patient</button><button class="qopt" type="button">D · Nobody, because it confuses people</button><p class="qwhy">The model can invent a title. Your code knows exactly which page it used.</p></div><p class="quiz-score"></p></section>
+<section class="section" id="official"><div class="section-kicker"><span class="klabel">Sources covered</span><h2>What this session teaches, and where it came from</h2></div>
+<div class="covered"><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS Generative AI Developer - Professional exam guide, AIP-C01</span><span class="note">Tasks 1.4 and 1.5: storage, search and finding text for a model. Data checks (1.3) are only touched here; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Amazon Bedrock guide: Knowledge Bases</span><span class="note">Managed or your own storage, labels, filters, sync; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Amazon S3 guide: S3 Vectors with Knowledge Bases</span><span class="note">Search by meaning only, and its limits; read 2026-12-25</span></div><div class="covered-row"><span class="status pill light">◐</span><span class="name">Cutting and ranking in depth</span><span class="note">See Learn RAG</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Brackenhall Clinics</span><span class="note">Constructed example. The leaflets and questions are invented. Nothing here is medical advice</span></div></div></section>
+<section class="cheat" id="cheatsheet"><h3>Session 2 cheat sheet <span>· pin this</span></h3><div class="grid-2"><div class="cheat-item"><b>Labels first</b><span>Remove other clinics and old dates, then search.</span></div><div class="cheat-item"><b>Clinic, dates, title</b><span>Three labels. The owner of the leaflet writes them.</span></div><div class="cheat-item"><b>Meaning or words?</b><span>Meaning finds "car" on a parking page. Exact words find names and codes.</span></div><div class="cheat-item"><b>Source</b><span>Your code adds it, not the model.</span></div><div class="cheat-item"><b>"I do not know"</b><span>A good answer. Collect them, and write the missing leaflet.</span></div><div class="cheat-item"><b>Sync</b><span>A new file changes nothing until it has been read.</span></div></div></section>
+<div class="callout next"><span class="nx-pill">Next session</span><p>An assistant that can act. So far it only answers. Now a patient writes: "Can you move my appointment to Thursday?" You give the model tools, and you decide what it may do without asking.</p></div>
+<footer class="pagefoot"><span>Session 2 of 6 · learn-aws-genai-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span><span><a href="01-which-model-and-says-who.html">← Prev: Which model, and says who?</a> &nbsp;·&nbsp; <a href="03-an-assistant-that-can-act.html">Next: An assistant that can act →</a></span></footer>
+</main>
+<script src="../assets/timer.js?v=1"></script>
+<script src="../assets/labs.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

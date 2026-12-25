@@ -1,0 +1,157 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Brackenhall assistant, for the lab in Production GenAI on Bedrock. Delete it when you finish.
+
+Parameters:
+  ModelId: { Type: String, Default: "amazon.nova-lite-v1:0", Description: The model that answers }
+  BackupModelId: { Type: String, Default: "amazon.nova-pro-v1:0", Description: Used when the first one is busy }
+  GroundingLimit: { Type: Number, Default: 0.7, MinValue: 0, MaxValue: 0.99, Description: Answers below this score are blocked }
+  PracticeDate: { Type: String, Default: "2027-01-11", Description: The day the assistant thinks it is. The practice leaflets fit this date }
+  KnowledgeBaseId: { Type: String, Default: "", Description: Leave empty to search the leaflets inside the function }
+
+Conditions:
+  HasKnowledgeBase: !Not [!Equals [!Ref KnowledgeBaseId, ""]]
+
+Globals:
+  Function:
+    Runtime: python3.14
+    Handler: app.lambda_handler
+    MemorySize: 1024
+
+Resources:
+  # ---- the bookings, as in the serverless course ----
+  Bookings:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: clinic, AttributeType: S }
+        - { AttributeName: slot, AttributeType: S }
+        - { AttributeName: patient, AttributeType: S }
+      KeySchema:
+        - { AttributeName: clinic, KeyType: HASH }
+        - { AttributeName: slot, KeyType: RANGE }
+      GlobalSecondaryIndexes:
+        - IndexName: by_patient
+          KeySchema:
+            - { AttributeName: patient, KeyType: HASH }
+            - { AttributeName: slot, KeyType: RANGE }
+          Projection: { ProjectionType: ALL }
+
+  # ---- who can sign in ----
+  Patients:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      AdminCreateUserConfig: { AllowAdminCreateUserOnly: true }
+
+  AssistantPage:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      UserPoolId: !Ref Patients
+      ExplicitAuthFlows: [ALLOW_USER_PASSWORD_AUTH, ALLOW_REFRESH_TOKEN_AUTH]
+
+  # ---- the public web address ----
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      DefaultRouteSettings: { ThrottlingRateLimit: 2, ThrottlingBurstLimit: 5 } # also protects your bill
+      CorsConfiguration:
+        AllowOrigins: ["http://localhost:8000"]
+        AllowMethods: [POST]
+        AllowHeaders: [authorization, content-type]
+      Auth:
+        DefaultAuthorizer: PatientSignIn
+        Authorizers:
+          PatientSignIn:
+            IdentitySource: $request.header.Authorization
+            JwtConfiguration:
+              issuer: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${Patients}
+              audience: [!Ref AssistantPage]
+
+  # ---- the safeguards from session 4 ----
+  Guardrail:
+    Type: AWS::Bedrock::Guardrail
+    Properties:
+      Name: !Sub "${AWS::StackName}-guardrail"
+      BlockedInputMessaging: I cannot help with this here. For a medical question, a nurse can help you on 555-0100. In an emergency, call the emergency number now.
+      BlockedOutputsMessaging: I am not sure about this. Please call reception on 555-0100.
+      ContentPolicyConfig:
+        FiltersConfig:
+          - { Type: PROMPT_ATTACK, InputStrength: HIGH, OutputStrength: NONE }
+      TopicPolicyConfig:
+        TopicsConfig:
+          - Name: MedicalAdvice
+            Type: DENY
+            Definition: Asking for or giving a diagnosis, the meaning of a test result, or advice to start, stop, combine or change a medicine.
+            Examples:
+              - Can I take ibuprofen with my blood pressure tablets?
+              - My blood test says 7.2. Is that bad?
+              - Should I stop my tablets before the scan?
+              - Is this rash something serious?
+      SensitiveInformationPolicyConfig:
+        PiiEntitiesConfig:
+          - { Type: CREDIT_DEBIT_CARD_NUMBER, Action: BLOCK }
+      ContextualGroundingPolicyConfig:
+        FiltersConfig:
+          - { Type: GROUNDING, Threshold: !Ref GroundingLimit }
+
+  # ---- the two functions ----
+  BookingFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: booking/
+      Timeout: 5
+      LoggingConfig: { LogGroup: !Ref BookingLog }
+      Environment:
+        Variables: { TABLE: !Ref Bookings }
+      Policies:
+        - Statement:
+            - { Effect: Allow, Action: dynamodb:PutItem, Resource: !GetAtt Bookings.Arn }
+      Events:
+        Book:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Path: /bookings, Method: POST }
+
+  AssistantFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: assistant/
+      Timeout: 28 # API Gateway stops waiting after 30 seconds
+      LoggingConfig: { LogGroup: !Ref AssistantLog }
+      Environment:
+        Variables:
+          TABLE: !Ref Bookings
+          MODELS: !Sub "${ModelId},${BackupModelId}"
+          GUARDRAIL: !GetAtt Guardrail.GuardrailId
+          TODAY: !Ref PracticeDate
+          KNOWLEDGE_BASE: !Ref KnowledgeBaseId
+      Policies: # only what this function needs
+        - Statement:
+            - { Effect: Allow, Action: "bedrock:InvokeModel", Resource: !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/amazon.nova-*" }
+            - { Effect: Allow, Action: "bedrock:ApplyGuardrail", Resource: !GetAtt Guardrail.GuardrailArn }
+            - { Effect: Allow, Action: "dynamodb:Query", Resource: !Sub "${Bookings.Arn}/index/by_patient" }
+            - { Effect: Allow, Action: ["dynamodb:PutItem", "dynamodb:DeleteItem"], Resource: !GetAtt Bookings.Arn }
+        - !If
+          - HasKnowledgeBase
+          - Statement:
+              - { Effect: Allow, Action: "bedrock:Retrieve", Resource: !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:knowledge-base/${KnowledgeBaseId}" }
+          - !Ref AWS::NoValue
+      Events:
+        Ask:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Path: /ask, Method: POST }
+
+  # ---- logs that delete themselves after a week ----
+  BookingLog:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/booking", RetentionInDays: 7 }
+
+  AssistantLog:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: !Sub "/${AWS::StackName}/assistant", RetentionInDays: 7 }
+
+Outputs:
+  API: { Value: !Sub "https://${Api}.execute-api.${AWS::Region}.amazonaws.com" }
+  POOL: { Value: !Ref Patients }
+  CLIENT: { Value: !Ref AssistantPage }
+  GUARDRAIL: { Value: !GetAtt Guardrail.GuardrailId }

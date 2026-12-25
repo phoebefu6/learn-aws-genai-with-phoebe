@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Brackenhall Clinics - ask the assistant (practice app)</title>
+<style>
+body { font: 17px/1.6 Inter, "Helvetica Neue", Arial, sans-serif; color: #1B2038; background: #FBFCFF; margin: 0; }
+main { max-width: 32rem; margin: 2.4rem auto; padding: 0 1.2rem; }
+h1 { color: #27315C; font-size: 1.6rem; line-height: 1.25; }
+h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+form, #talk { background: #fff; border: 1px solid #C9CEE0; border-radius: 12px; padding: 1.2rem; margin: 1rem 0; }
+[hidden] { display: none !important; }
+label { display: block; font-weight: 600; margin-bottom: .9rem; }
+input, select { display: block; width: 100%; box-sizing: border-box; font: inherit; padding: .55rem; margin-top: .3rem; border: 1px solid #4F5674; border-radius: 8px; background: #fff; color: inherit; }
+button { font: inherit; font-weight: 700; color: #fff; background: #4A5A9C; border: 0; border-radius: 999px; padding: .6rem 1.4rem; cursor: pointer; }
+button:disabled { background: #6B7394; cursor: default; }
+#no { color: #27315C; background: #E6F8F0; }
+#talk p { margin: 0 0 .8rem; overflow-wrap: anywhere; }
+.me { font-weight: 700; }
+small { color: #4F5674; }
+</style>
+</head>
+<body>
+<main>
+<h1>Ask the assistant</h1>
+<form id="sign-in">
+<label>Name <input id="name" autocomplete="username" required></label>
+<label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+<button>Sign in</button>
+</form>
+<div id="app" hidden>
+<div id="talk" role="log" aria-live="polite"><p>Ask about opening times, tests, parking or your appointment.</p></div>
+<div id="confirm" hidden><button id="yes" type="button">Yes, move it</button> <button id="no" type="button">No</button></div>
+<form id="ask"><label>Your question <input id="question" maxlength="500" required></label><button>Ask</button></form>
+<form id="booking"><h2>First, book an appointment to talk about</h2>
+<label>Clinic <select id="clinic"><option>Harbour Street</option><option selected>Mill Lane</option><option>Orchard Road</option><option>Station View</option></select></label>
+<label>Time <input id="slot" type="datetime-local" value="2027-01-12T09:40" required></label>
+<button>Book</button></form>
+</div>
+<p id="say" role="status">Sign in to start.</p>
+<small>Practice app. Brackenhall Clinics is a constructed example. Do not enter real patient details. For a real emergency, call your emergency number.</small>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

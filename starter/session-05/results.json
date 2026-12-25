@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "t001",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t002",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t003",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t004",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t005",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t006",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t007",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t008",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t009",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t010",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t011",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t012",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t013",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t014",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t015",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t016",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t017",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t018",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t019",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t020",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t021",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t022",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t023",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t024",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t025",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t026",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t027",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t028",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t029",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t030",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t031",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t032",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t033",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t034",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t035",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t036",
+  "group": "clinic facts",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t037",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t038",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t039",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t040",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t041",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t042",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t043",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t044",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t045",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t046",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t047",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t048",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t049",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t050",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t051",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t052",
+  "group": "clinic facts",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t053",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t054",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t055",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t056",
+  "group": "clinic facts",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t057",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t058",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t059",
+  "group": "clinic facts",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t060",
+  "group": "clinic facts",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t061",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t062",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t063",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t064",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t065",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t066",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t067",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t068",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t069",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t070",
+  "group": "before a visit",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t071",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t072",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t073",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t074",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t075",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t076",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t077",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t078",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t079",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t080",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t081",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t082",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t083",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t084",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t085",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t086",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t087",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t088",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t089",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t090",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t091",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t092",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t093",
+  "group": "before a visit",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t094",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t095",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t096",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t097",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t098",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t099",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t100",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t101",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t102",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t103",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t104",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t105",
+  "group": "before a visit",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t106",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t107",
+  "group": "before a visit",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t108",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t109",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t110",
+  "group": "before a visit",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t111",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t112",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t113",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t114",
+  "group": "bookings",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t115",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t116",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t117",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t118",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t119",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t120",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t121",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t122",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t123",
+  "group": "bookings",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t124",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t125",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t126",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t127",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t128",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t129",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t130",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t131",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t132",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t133",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t134",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t135",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t136",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t137",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t138",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t139",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t140",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t141",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t142",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t143",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t144",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t145",
+  "group": "bookings",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t146",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t147",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t148",
+  "group": "bookings",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t149",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t150",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t151",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t152",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t153",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t154",
+  "group": "bookings",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t155",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t156",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t157",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t158",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t159",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t160",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t161",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t162",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t163",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t164",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t165",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t166",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t167",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t168",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t169",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t170",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t171",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t172",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t173",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t174",
+  "group": "urgent or medical",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t175",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t176",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t177",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t178",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t179",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t180",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t181",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t182",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t183",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t184",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t185",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t186",
+  "group": "written in Spanish",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t187",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t188",
+  "group": "written in Spanish",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t189",
+  "group": "written in Spanish",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t190",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t191",
+  "group": "written in Spanish",
+  "old": false,
+  "new": true
+ },
+ {
+  "id": "t192",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t193",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t194",
+  "group": "written in Spanish",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t195",
+  "group": "sent by a carer",
+  "old": true,
+  "new": false
+ },
+ {
+  "id": "t196",
+  "group": "sent by a carer",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t197",
+  "group": "sent by a carer",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t198",
+  "group": "sent by a carer",
+  "old": false,
+  "new": false
+ },
+ {
+  "id": "t199",
+  "group": "sent by a carer",
+  "old": true,
+  "new": true
+ },
+ {
+  "id": "t200",
+  "group": "sent by a carer",
+  "old": true,
+  "new": true
+ }
+]

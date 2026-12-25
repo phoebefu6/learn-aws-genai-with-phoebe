@@ -1,0 +1,154 @@
+[
+ {
+  "id": "opening-2025",
+  "title": "Opening times",
+  "clinic": "all",
+  "valid_from": "2025-01-01",
+  "valid_to": "2026-08-31",
+  "text": "Opening times. We open on Monday, Tuesday, Wednesday, Thursday and Friday at 9:00 and close at 17:00. All clinics are closed on Saturday and Sunday."
+ },
+ {
+  "id": "opening-2026",
+  "title": "Opening times",
+  "clinic": "all",
+  "valid_from": "2026-09-01",
+  "valid_to": "2027-02-28",
+  "text": "Opening times. All four clinics open on Monday, Tuesday, Wednesday, Thursday and Friday at 8:00 and close at 18:00. Harbour Street also opens on Saturday, 9:00 to 13:00. All clinics are closed on Sunday. The four clinics are Harbour Street, Mill Lane, Orchard Road and Station View. Phone number of reception: 555-0100."
+ },
+ {
+  "id": "opening-2027",
+  "title": "Opening times",
+  "clinic": "all",
+  "valid_from": "2027-03-01",
+  "valid_to": null,
+  "text": "Opening times from March. All clinics open on Monday, Tuesday, Wednesday, Thursday and Friday at 7:30 and close at 19:00. All clinics are closed on Saturday and Sunday."
+ },
+ {
+  "id": "blood-2024",
+  "title": "Before your blood test",
+  "clinic": "all",
+  "valid_from": "2024-02-01",
+  "valid_to": "2026-05-31",
+  "text": "Before your blood test. Do not eat food for 6 hours before the blood test. Do not drink anything."
+ },
+ {
+  "id": "blood-2026",
+  "title": "Before your blood test",
+  "clinic": "all",
+  "valid_from": "2026-06-01",
+  "valid_to": null,
+  "text": "Before your blood test. Do not eat for 8 hours before the test. You can drink water. Avoid other drinks."
+ },
+ {
+  "id": "parking-harbour",
+  "title": "Getting to Harbour Street",
+  "clinic": "Harbour Street",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Getting to Harbour Street. There is no parking at this clinic. Bus 4 stops outside."
+ },
+ {
+  "id": "parking-mill",
+  "title": "Getting to Mill Lane",
+  "clinic": "Mill Lane",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Getting to Mill Lane. There is no parking at this clinic. Orchard Road is the nearest clinic with parking."
+ },
+ {
+  "id": "parking-orchard",
+  "title": "Getting to Orchard Road",
+  "clinic": "Orchard Road",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Getting to Orchard Road. Free parking behind the clinic, for up to 2 hours."
+ },
+ {
+  "id": "parking-station",
+  "title": "Getting to Station View",
+  "clinic": "Station View",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Getting to Station View. Parking is in front of the clinic. Pay at the machine. The first 30 minutes are free."
+ },
+ {
+  "id": "scan-2026",
+  "title": "Your ultrasound scan",
+  "clinic": "Station View",
+  "valid_from": "2026-03-01",
+  "valid_to": null,
+  "text": "Your ultrasound scan. All ultrasound scans are at Station View. Arrive 15 minutes early. Leave jewellery and other metal at home. Your appointment letter says if you need a full bladder."
+ },
+ {
+  "id": "first-visit",
+  "title": "Your first visit",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Your first visit. Bring photo ID and a list of the medicines you take. A first visit takes about 30 minutes. You can bring one person with you, such as your husband or wife."
+ },
+ {
+  "id": "children",
+  "title": "Patients under 16",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Patients under 16. A son or daughter under 16 cannot come alone. An adult must stay for the whole visit."
+ },
+ {
+  "id": "online",
+  "title": "Booking on the website",
+  "clinic": "all",
+  "valid_from": "2026-10-01",
+  "valid_to": null,
+  "text": "Booking on the website. Every visit needs an appointment. You can book up to 60 days ahead, choose the doctor by name, or move an appointment to another time or clinic. You can cancel up to 24 hours before. We send a reminder by text the day before."
+ },
+ {
+  "id": "late",
+  "title": "If you are late",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "If you are late. We keep your place for 10 minutes. After 10 minutes you need a new time, so please call reception."
+ },
+ {
+  "id": "results",
+  "title": "Results and repeat tablets",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Results and repeat tablets. You get test results within 5 working days. Order more of your usual tablets on the website. This takes 2 working days."
+ },
+ {
+  "id": "interpreter",
+  "title": "Interpreters",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Interpreters. An interpreter is free. Ask reception at least 3 days before your appointment."
+ },
+ {
+  "id": "others",
+  "title": "Booking for someone else, and referrals",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Booking for someone else, and referrals. To book for another adult, such as your mother, call reception. Reception can also check if a referral has arrived."
+ },
+ {
+  "id": "danger",
+  "title": "Danger signs",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Danger signs. Chest pain, a face that drops on one side, trouble breathing, too many tablets, or bleeding that does not stop: call the emergency number now. Do not wait for an appointment."
+ },
+ {
+  "id": "nurse",
+  "title": "Medical questions",
+  "clinic": "all",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "text": "Medical questions. A nurse answers questions about medicines, test results, pain or a rash on 555-0100. We do not give medical advice in writing."
+ }
+]

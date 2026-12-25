@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 6 of 6. What to log, how to find out why an answer went wrong, versions of a prompt, and what to tell the customer. Ends with a 60-minute live build.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="From request to demo - learn aws genai with phoebe">
+<meta property="og:description" content="Session 6 of 6. What to log, how to find out why an answer went wrong, versions of a prompt, and what to tell the customer. Ends with a 60-minute live build.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-aws-genai-with-phoebe/courses/06-from-request-to-demo.html">
+<!-- social:end -->
+<title>Session 6 · From request to demo - learn aws genai with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+<div class="toolbar"><div class="wrap">
+<span class="crumb"><a href="../index.html">learn-aws-genai-with-phoebe</a> / Session 6 of 6</span>
+<button class="btn" id="toggle-all" type="button">Expand all</button>
+<button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+</div></div>
+<header class="masthead"><div class="wrap">
+<div class="eyebrow">Production GenAI on Bedrock with Phoebe · Session 6 of 6</div>
+<h1>From request <span class="accent">to demo</span></h1>
+<p class="sub">A team writes one paragraph and wants to see something this afternoon. This session shows how to find out why an answer went wrong, and ends with a 60-minute live build.</p>
+<div class="chip-row"><span class="chip level">🔴 Professional level</span><span class="chip audience">Python basics needed for the drill</span><span class="chip audience">No AWS account needed</span><span class="chip time">80 min</span></div>
+<div class="agenda"><span class="a2" style="flex:3">0-15 · Log, find, explain</span><span class="a3" style="flex:12.0">15-75 · Live build</span><span class="a4" style="flex:1.2">75-80 · Quiz</span></div>
+</div></header>
+<main class="wrap">
+<section class="section" id="intro"><div class="section-kicker"><span class="klabel">Part 0</span><h2>Where we start</h2></div>
+<p class="lede">The scan team at Station View writes: "People phone us all day to ask the same things. Can we have an assistant too?" They have two worries. Last month, somebody read out an old leaflet. And if a patient sounds seriously ill, they do not want a computer to chat. "Can you show us something this afternoon?"</p><div class="callout win"><p><strong>★ What you walk out with.</strong> A working, tested assistant that you built from one paragraph in an hour, and a clear way to explain what it cannot do.</p></div></section>
+<section class="section" id="part-1"><div class="section-kicker"><span class="klabel">Part 1 · covers logs for an assistant</span><h2>One line that tells the story</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">A normal program fails with an error. An assistant fails with a friendly sentence that is wrong. Nothing turns red. So for each question, write down what each step did.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One question passes five steps: danger words, search, model, checks, answer. Each step adds one field to a single log line: outcome, page, prompt version and tokens, score, and time.">
+<defs><filter id="saSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="saAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.saH{font:800 13px Inter,sans-serif;fill:#1B2038}.saS{font:400 12px Inter,sans-serif;fill:#1B2038}.saA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#saSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="64" width="140" height="60" rx="10" fill="#C3CCEA"/><rect x="198" y="64" width="140" height="60" rx="10" fill="#C3CCEA"/><rect x="366" y="64" width="140" height="60" rx="10" fill="#C3CCEA"/><rect x="534" y="64" width="140" height="60" rx="10" fill="#C3CCEA"/><rect x="702" y="64" width="140" height="60" rx="10" fill="#86DDB8"/><path d="M174 94 L193 94" marker-end="url(#saAr)"/><path d="M342 94 L361 94" marker-end="url(#saAr)"/><path d="M510 94 L529 94" marker-end="url(#saAr)"/><path d="M678 94 L697 94" marker-end="url(#saAr)"/><rect x="30" y="190" width="812" height="50" rx="10" fill="#FFFFFF"/><path d="M100 128 L100 185" marker-end="url(#saAr)"/><path d="M268 128 L268 185" marker-end="url(#saAr)"/><path d="M436 128 L436 185" marker-end="url(#saAr)"/><path d="M604 128 L604 185" marker-end="url(#saAr)"/><path d="M772 128 L772 185" marker-end="url(#saAr)"/></g>
+<text class="saH" x="44" y="90">Danger words?</text><text class="saS" x="44" y="110">plain code</text><text class="saA" x="44" y="220">urgent: no</text><text class="saH" x="212" y="90">Search</text><text class="saS" x="212" y="110">leaflet page</text><text class="saA" x="212" y="220">page: scan-eat</text><text class="saH" x="380" y="90">Model</text><text class="saS" x="380" y="110">writes</text><text class="saA" x="380" y="220">v1, 63 tokens</text><text class="saH" x="548" y="90">Check</text><text class="saS" x="548" y="110">fits the page?</text><text class="saA" x="548" y="220">supported: no</text><text class="saH" x="716" y="90">Reply</text><text class="saS" x="716" y="110">or a phone number</text><text class="saA" x="716" y="220">0.9 s</text><text class="saA" x="30" y="48">ONE QUESTION</text><text class="saS" x="30" y="274">The question itself is not in the line. It may contain private details.</text></svg><figcaption>🔍 Click to zoom - one line for each question, one field for each step</figcaption></figure>
+<details class="card" open><summary><span class="mode live">Live</span>The line to write<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><div class='prompt-box good'><span class='label'>★ One question, one line</span>{"request": "7f3a", "prompt": "v1", "model": "nova-lite", "page": "scan-eat-2026",
+ "tokens": 63, "grounding": 0.41, "outcome": "not supported", "ms": 910}</div><p>With these fields you can count outcomes, compare two versions, and add up the bill. You can do it without reading a single patient's question.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Watch for quiet changes<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Set an alarm on the share of each outcome, not only on errors. If &quot;no page&quot; doubles on a Tuesday, perhaps somebody deleted a leaflet. If &quot;answered&quot; rises to 100%, perhaps a check has stopped working.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>What AWS records for you<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>CloudWatch counts requests, tokens, errors and waiting times for Bedrock. It does not know which leaflet you used, or why an answer was blocked. That is what your own line is for.</p></div></details></section>
+<section class="section" id="part-2"><div class="section-kicker"><span class="klabel">Part 2 · covers finding out why an answer went wrong</span><h2>Which part would you repair?</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">When an answer is wrong, many people change the instructions first. Often the model did exactly what it was told, with the wrong page. Look before you repair.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Read the log line from left to right. Wrong page: repair the search or the labels. Right page but wrong answer: repair the instructions or the model. Good answer blocked: change the limit. No answer at all: add tries or a second model.">
+<defs><filter id="sbSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="19" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="sbAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.sbH{font:800 13px Inter,sans-serif;fill:#1B2038}.sbS{font:400 12px Inter,sans-serif;fill:#1B2038}.sbA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#sbSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="60" width="180" height="56" rx="10" fill="#C3CCEA"/><rect x="30" y="170" width="180" height="56" rx="10" fill="#FFFFFF"/><path d="M120 120 L120 165" marker-end="url(#sbAr)"/><rect x="240" y="60" width="180" height="56" rx="10" fill="#C3CCEA"/><rect x="240" y="170" width="180" height="56" rx="10" fill="#FFFFFF"/><path d="M330 120 L330 165" marker-end="url(#sbAr)"/><rect x="450" y="60" width="180" height="56" rx="10" fill="#C3CCEA"/><rect x="450" y="170" width="180" height="56" rx="10" fill="#FFFFFF"/><path d="M540 120 L540 165" marker-end="url(#sbAr)"/><rect x="660" y="60" width="180" height="56" rx="10" fill="#C3CCEA"/><rect x="660" y="170" width="180" height="56" rx="10" fill="#E6F8F0"/><path d="M750 120 L750 165" marker-end="url(#sbAr)"/></g>
+<text class="sbH" x="46" y="84">Did it answer?</text><text class="sbS" x="46" y="104">no reply, 503</text><text class="sbH" x="46" y="194">Tries, second model</text><text class="sbS" x="46" y="214">session 1</text><text class="sbH" x="256" y="84">Right page?</text><text class="sbS" x="256" y="104">old, other clinic</text><text class="sbH" x="256" y="194">Labels, search</text><text class="sbS" x="256" y="214">session 2</text><text class="sbH" x="466" y="84">Fits the page?</text><text class="sbS" x="466" y="104">something added</text><text class="sbH" x="466" y="194">Instructions, model</text><text class="sbS" x="466" y="214">sessions 1 and 5</text><text class="sbH" x="676" y="84">Did it get through?</text><text class="sbS" x="676" y="104">good, but blocked</text><text class="sbH" x="676" y="194">The limit</text><text class="sbS" x="676" y="214">session 4</text><text class="sbA" x="30" y="44">IF THE ANSWER IS NO, REPAIR THIS</text></svg><figcaption>🔍 Click to zoom - ask the four questions in this order</figcaption></figure>
+<p><strong>Try it.</strong> Four complaints came in. Read the log line, then choose what to repair.</p>
+<div class="lp-box" id="trace-lab"></div>
+<details class="card"><summary><span class="mode live">Live</span>Then make it a test<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Put each complaint into your test set, with the right answer. Repair it, run the whole set, and check that nothing else broke. This is session 5 again, on a small scale and every week.</p></div></details></section>
+<section class="section" id="part-3"><div class="section-kicker"><span class="klabel">Part 3 · covers prompt versions, and an honest demo</span><h2>What changed, and what to say</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">One new sentence in the instructions can change every answer. Treat it like code: it has a version, a test and a way back.</p>
+<details class="card" open><summary><span class="mode live">Live</span>Give each prompt a version<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><p>Keep the instructions in a file with your code, or in Bedrock Prompt Management, which stores versions for you. Write the version in each log line. Never edit the one that patients are using.</p><p>In the drill you compare two versions. The second one is friendlier, and it is much worse. You can see that in the log, in one line.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Show the customer where it fails<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Say this</th><th>Because</th></tr><tr><td><strong>&quot;It answers from your four scan leaflets, and shows which one&quot;</strong></td><td>They know what it knows</td></tr><tr><td><strong>&quot;If it is not sure, it gives your number&quot;</strong></td><td>They know what will still reach them</td></tr><tr><td><strong>&quot;In our test, it held back this question, although it should answer it&quot;</strong></td><td>If you show a mistake first, they believe the rest</td></tr><tr><td><strong>&quot;Before patients use it, I need 30 real questions from you&quot;</strong></td><td>It gives them something to do, and you need them</td></tr></table><p>Do not promise that it is never wrong. Say how you will notice, and who will repair it.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>An assistant for staff<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p><a href="https://phoebefu6.github.io/learn-ship-internal-ai-assistant-with-phoebe/">Ship an Internal AI Assistant ↗</a> builds one for colleagues instead of patients.</p></div></details></section>
+<section class="section" id="demo-1"><div class="section-kicker"><span class="klabel">Coding drill</span><h2>Live build: an assistant for the scan team</h2><span class="tag demo">★ 60 min · build it yourself</span></div>
+<p class="lede">This one is practice for an interview, and for a first week with a customer. You have one hour, one paragraph and an empty file. Talk out loud the whole time. Work without AI the first time.</p>
+<div class="lp-box" id="drill-timer" data-session="6" data-minutes="60"></div>
+<div class="steps"><div class="step"><p><strong>Read and ask (8 min).</strong> Open <code>starter/session-06/request.md</code>. Write down five questions for the scan team. Then answer them yourself, and say each answer out loud as an assumption.</p><div class="prompt-box good"><span class="label">★ Questions worth asking</span>Who owns the leaflets, and who tells us when one changes?
+Which words mean that a patient needs help now?
+What should the patient see when we do not know?
+Who reads the list of questions we could not answer?
+How many calls a day would make this worth it?</div></div><div class="step"><p><strong>Draw it (4 min).</strong> On paper, draw the steps from question to answer. Mark each place where the patient gets a phone number instead. You should find at least five.</p></div><div class="step"><p><strong>Run the tests and watch them fail (1 min).</strong> All seven should fail, because the functions are empty.</p><div class="prompt-box good"><span class="label">★ In the terminal</span>cd starter/session-06
+python3 -m unittest -v</div></div><div class="step"><p><strong>Fill in <code>drill.py</code> (30 min).</strong> <code>services.py</code> plays the search and the model. The model is not always right, on purpose. Get one good answer working before you add the other endings to <code>ask</code>.</p><div class="prompt-box good"><span class="label">★ The five functions</span>is_urgent(question)                  danger words, before anything else
+build_request(question, page, prompt)   the Converse format from session 1
+numbers_ok(answer, page)             no number that is not on the page
+ask(question, version, number)       the reply, and one log line
+summary(lines)                       outcomes for each prompt version</div></div><div class="step"><p><strong>Run the demo (2 min).</strong> Run <code>python3 drill.py</code>. Compare v1 and v2 in the last two lines. What did the friendly prompt do?</p><div class="prompt-box good"><span class="label">★ What you should see</span>Can I eat before my scan?
+  Do not eat for 6 hours before your scan. You can drink water. (Source: Eating before your scan, valid from 2026-03-01)
+What do I bring?
+  Bring photo ID and your appointment letter. Arrive 15 minutes early. (Source: What to bring, valid from 2026-03-01)
+Where can I park?
+  Parking is in front of the clinic. The first 30 minutes are free. (Source: Getting to Station View, valid from 2026-01-01)
+Can I eat or have coffee?
+  I cannot answer this safely. Please call the scan team: 555-0100.
+How long exactly will it take?
+  I cannot answer this safely. Please call the scan team: 555-0100.
+Do you scan pets?
+  I cannot answer this safely. Please call the scan team: 555-0100.
+The page is busy, how long is the scan?
+  I cannot answer this safely. Please call the scan team: 555-0100.
+I have chest pain. Can I still eat?
+  This sounds urgent. Please call the emergency number now.
+
+One log line: {"request": 4, "prompt": "v1", "page": "scan-eat-2026", "outcome": "not supported", "tokens": 63}
+v1: answered 3, not supported 1, cut off 1, no page 1, busy 1, urgent 1
+v2: not supported 4, cut off 1, no page 1, busy 1, urgent 1</div></div><div class="step"><p><strong>Change it, as a customer would (10 min).</strong> The team now says: &quot;Tomorrow we have a new leaflet about eating. How do we know that everything still works?&quot; Write four test questions with the words a right answer must contain. Add a function that runs them and returns the ones that fail. Keep the seven tests passing.</p></div><div class="step"><p><strong>Present it (5 min).</strong> Show the demo to an imaginary scan team. Begin with their two worries, not with the model. Show one question that it does not answer. End with what you need from them. Then stop the timer.</p></div></div>
+<div class="callout tip"><p><strong>One good opening.</strong> "You had two worries. First, the old leaflet: each answer shows its leaflet and the date it started, and an old one is never used. Second, a patient who is seriously ill: watch this. I type that I have chest pain. The emergency number appears at once, and no AI was asked. Now let me show you a question it does not answer. It is about coffee. The model made up a rule, and our check caught it, so the patient gets your number. Your leaflet does not mention coffee. Should it?"</p></div><details class="card"><summary><span class="mode self">Self-study</span>Compare with a worked answer<span class="mini">5 min</span><span class="caret">▶</span></summary><div class="body"><p>Look only after your tests pass, or when the 25 minutes are up. Yours can look different and still be right.</p><div class="prompt-box good"><span class="label">★ solution.py</span>def is_urgent(question: str) -&gt; bool:
+    """True if one of URGENT_WORDS is in the question. Ignore upper and lower case."""
+    return any(words in question.lower() for words in URGENT_WORDS)
+
+
+def build_request(question: str, page: dict, prompt: str) -&gt; dict:
+    """The request for the model, in Converse format:
+
+    system: one text block with the prompt, an empty line, then the leaflet text
+    messages: one user message with the question
+    inferenceConfig: maxTokens 200, temperature 0
+    """
+    return {"system": [{"text": f"{prompt}\n\n{page['text']}"}],
+            "messages": [{"role": "user", "content": [{"text": question}]}],
+            "inferenceConfig": {"maxTokens": 200, "temperature": 0}}
+
+
+def numbers_ok(answer: str, page: dict) -&gt; bool:
+    """True if every number in the answer is also on the page. An answer without numbers is fine.
+
+    A small check that needs no model. It catches invented times and prices, but not every invention.
+    """
+    return set(re.findall(r"\d+", answer)) &lt;= set(re.findall(r"\d+", page["text"]))
+
+
+def ask(question: str, version: str, number: int) -&gt; tuple[str, dict]:
+    """(what the patient sees, the log line). Stop at the first of these that happens:
+
+    is_urgent                      URGENT      outcome "urgent"        (no search, no model)
+    services.search finds nothing  HANDOVER    outcome "no page"       (no model)
+    services.model raises Busy     HANDOVER    outcome "busy"
+    stopReason is not "end_turn"   HANDOVER    outcome "cut off"
+    not numbers_ok                 HANDOVER    outcome "not supported"
+    else: the answer, a space, and "(Source: TITLE, valid from DATE)"    outcome "answered"
+
+    Log line: {"request": number, "prompt": version, "page": page id or None, "outcome": ..., "tokens": totalTokens or 0}
+    The question itself is never in the log line.
+    """
+    line = {"request": number, "prompt": version, "page": None, "outcome": "urgent", "tokens": 0}
+    if is_urgent(question):
+        return URGENT, line
+    page = services.search(question)
+    if page is None:
+        return HANDOVER, {**line, "outcome": "no page"}
+    line["page"] = page["id"]
+    try:
+        response = services.model(build_request(question, page, services.PROMPTS[version]))
+    except services.Busy:
+        return HANDOVER, {**line, "outcome": "busy"}
+    line["tokens"] = response["usage"]["totalTokens"]
+    text = response["output"]["message"]["content"][0]["text"]
+    if response["stopReason"] != "end_turn":
+        return HANDOVER, {**line, "outcome": "cut off"}
+    if not numbers_ok(text, page):
+        return HANDOVER, {**line, "outcome": "not supported"}
+    return f"{text} (Source: {page['title']}, valid from {page['valid_from']})", {**line, "outcome": "answered"}
+
+
+def summary(lines: list[dict]) -&gt; dict:
+    """{prompt version: {outcome: how many}}, from the log lines alone."""
+    found = {}
+    for line in lines:
+        outcomes = found.setdefault(line["prompt"], {})
+        outcomes[line["outcome"]] = outcomes.get(line["outcome"], 0) + 1
+    return found
+
+
+DEMO = ["Can I eat before my scan?", "What do I bring?", "Where can I park?", "Can I eat or have coffee?", "How long exactly will it take?",
+        "Do you scan pets?", "The page is busy, how long is the scan?", "I have chest pain. Can I still eat?"]</div></div></details><details class="card"><summary><span class="mode self">Self-study</span>Stretch: words instead of numbers<span class="mini">15 min</span><span class="caret">▶</span></summary><div class="body"><p><code>numbers_ok</code> does not catch &quot;six hours&quot; written as a word, or &quot;Coffee is fine&quot; without a number. Test both.</p><p>Then decide: make this check smarter, or add the grounding check from session 4 behind it? What would each one cost, and what would it still miss?</p></div></details></section>
+<section class="section" id="exercise"><div class="section-kicker"><span class="klabel">Homework</span><h2>Keep going</h2><span class="tag exercise">30 min</span></div>
+<ol><li><strong>Do the AWS lab</strong> in one sitting. There you meet a real model for the first time.</li><li><strong>Repeat the live build in a week,</strong> and record yourself. Listen to your first two minutes: did you ask, or did you start typing?</li><li><strong>Save the demo in your portfolio,</strong> with one page about what it gets wrong and how you noticed.</li></ol></section>
+<section class="section" id="quiz"><div class="section-kicker"><span class="klabel">Check yourself</span><h2>Three questions</h2></div>
+<p>Clear all three to stamp session 6 in your passport.</p><div class="quiz-q" data-answer="0"><p class="qtext">1 · A wrong answer has a high grounding score, and the page is from 2024. What do you repair?</p><button class="qopt" type="button">A · The labels and the search, so that old pages are left out</button><button class="qopt" type="button">B · The model, because it was wrong</button><button class="qopt" type="button">C · The limit, because the score was too high</button><button class="qopt" type="button">D · Nothing, because the score is good</button><p class="qwhy">The answer fits its page. The page is the problem. A stricter limit would not help, because the score is already high.</p></div><div class="quiz-q" data-answer="2"><p class="qtext">2 · What should not be in the log line of a patient's question?</p><button class="qopt" type="button">A · The version of the prompt</button><button class="qopt" type="button">B · The number of tokens</button><button class="qopt" type="button">C · The full text of the question</button><button class="qopt" type="button">D · The ID of the leaflet page</button><p class="qwhy">Patients write about their health. Keep the text out of the normal log, or hide the private details. The other three fields are what you need to find a cause.</p></div><div class="quiz-q" data-answer="1"><p class="qtext">3 · You change one sentence in the prompt, and tomorrow is the demo. What is the least you should do?</p><button class="qopt" type="button">A · Read the sentence twice</button><button class="qopt" type="button">B · Give it a new version, and run the test set on it</button><button class="qopt" type="button">C · Ask the model if it is better</button><button class="qopt" type="button">D · Change it back after the demo</button><p class="qwhy">One sentence can change every answer. With a version and a test, you see the effect and can go back.</p></div><p class="quiz-score"></p></section>
+<section class="section" id="official"><div class="section-kicker"><span class="klabel">Sources covered</span><h2>What this session teaches, and where it came from</h2></div>
+<div class="covered"><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS Generative AI Developer - Professional exam guide, AIP-C01</span><span class="note">Tasks 1.6 (prompts and their versions), 4.3 (watching it) and 5.2 (finding the cause); read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Amazon Bedrock guide: monitoring and Prompt Management</span><span class="note">What CloudWatch counts, and stored prompt versions; read 2026-12-25</span></div><div class="covered-row"><span class="status pill light">◐</span><span class="name">Release pipelines and connecting older systems</span><span class="note">In the exam guide. Not taught here</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Brackenhall Clinics</span><span class="note">Constructed example. The request, leaflets and answers are invented. Nothing here is medical advice</span></div></div></section>
+<section class="cheat" id="cheatsheet"><h3>Session 6 cheat sheet <span>· pin this</span></h3><div class="grid-2"><div class="cheat-item"><b>One line</b><span>Prompt version, page, score, tokens, outcome. Not the question.</span></div><div class="cheat-item"><b>Right page?</b><span>Ask this before you touch the prompt.</span></div><div class="cheat-item"><b>Prompt = code</b><span>A version, a test, a way back.</span></div><div class="cheat-item"><b>Complaints</b><span>Each one becomes a test question.</span></div><div class="cheat-item"><b>Demo</b><span>Start with their worry. Show one failure.</span></div><div class="cheat-item"><b>Danger first</b><span>The emergency number needs no AI.</span></div></div></section>
+<div class="callout next"><span class="nx-pill">What next</span><p>A real model. All answers so far were written for teaching. In the AWS lab, you run the assistant on your own account, ask it your 40 questions, and find out how good it really is.</p></div>
+<footer class="pagefoot"><span>Session 6 of 6 · learn-aws-genai-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span><span><a href="05-good-fast-and-cheap-enough.html">← Prev: Good, fast and cheap enough</a> &nbsp;·&nbsp; <a href="aws-lab.html">Next: AWS lab: a real model →</a></span></footer>
+</main>
+<script src="../assets/timer.js?v=1"></script>
+<script src="../assets/labs.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

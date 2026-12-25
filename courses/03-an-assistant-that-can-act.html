@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 3 of 6. Give a model tools, write the loop behind an agent, stop it, and ask the patient before a change. Ends with a 25-minute Python drill.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="An assistant that can act - learn aws genai with phoebe">
+<meta property="og:description" content="Session 3 of 6. Give a model tools, write the loop behind an agent, stop it, and ask the patient before a change. Ends with a 25-minute Python drill.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-aws-genai-with-phoebe/courses/03-an-assistant-that-can-act.html">
+<!-- social:end -->
+<title>Session 3 · An assistant that can act - learn aws genai with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+<div class="toolbar"><div class="wrap">
+<span class="crumb"><a href="../index.html">learn-aws-genai-with-phoebe</a> / Session 3 of 6</span>
+<button class="btn" id="toggle-all" type="button">Expand all</button>
+<button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+</div></div>
+<header class="masthead"><div class="wrap">
+<div class="eyebrow">Production GenAI on Bedrock with Phoebe · Session 3 of 6</div>
+<h1>An assistant <span class="accent">that can act</span></h1>
+<p class="sub">A patient wants to move an appointment, and the assistant can do it. This session shows how to write the loop behind an agent, and how to keep the last word in your own code.</p>
+<div class="chip-row"><span class="chip level">🔴 Professional level</span><span class="chip audience">Python basics needed for the drill</span><span class="chip audience">No AWS account needed</span><span class="chip time">45 min</span></div>
+<div class="agenda"><span class="a2" style="flex:3">0-15 · Tools, limits, choices</span><span class="a3" style="flex:5.0">15-40 · Coding drill</span><span class="a4" style="flex:1.2">40-45 · Quiz</span></div>
+</div></header>
+<main class="wrap">
+<section class="section" id="intro"><div class="section-kicker"><span class="klabel">Part 0</span><h2>Where we start</h2></div>
+<p class="lede">A patient writes: "I cannot come on Tuesday at 9:40. Is Thursday possible?" The assistant should look up the booking and offer to move it. The IT manager is nervous. "So the AI can change our appointments? What if somebody tells it to cancel them all?"</p><div class="callout win"><p><strong>★ What you walk out with.</strong> A loop that you wrote yourself, with tests that show it stops, refuses and asks before it changes anything.</p></div></section>
+<section class="section" id="part-1"><div class="section-kicker"><span class="klabel">Part 1 · covers tools and the agent loop</span><h2>The model asks, your code acts</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">A model only writes text. It cannot open your database. When you offer it tools, it can write: "Please run <code>my_bookings</code>." Your code runs it, sends the result back, and the model goes on. An <strong>agent</strong> is this loop.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The patient asks your code. Your code sends the question and a list of tools to the model. The model either answers, or asks for a tool. Your code runs the tool and sends the result back. This repeats, at most five times. A change to a booking stops the loop, and the patient is asked first. Only your code talks to the patient.">
+<defs><filter id="saSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="saAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.saH{font:800 13px Inter,sans-serif;fill:#1B2038}.saS{font:400 12px Inter,sans-serif;fill:#1B2038}.saA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#saSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="70" width="150" height="86" rx="10" fill="#FFFFFF"/><rect x="330" y="70" width="200" height="86" rx="10" fill="#C3CCEA"/><rect x="690" y="70" width="160" height="86" rx="10" fill="#86DDB8"/><rect x="330" y="226" width="200" height="54" rx="10" fill="#FFFFFF"/><rect x="30" y="226" width="190" height="54" rx="10" fill="#FFFFFF" stroke-dasharray="7 6"/><path d="M184 94 L325 94" marker-end="url(#saAr)"/><path d="M325 134 L185 134" marker-end="url(#saAr)"/><path d="M534 94 L685 94" marker-end="url(#saAr)"/><path d="M685 134 L535 134" marker-end="url(#saAr)"/><path d="M405 160 L405 221" marker-end="url(#saAr)"/><path d="M455 222 L455 161" marker-end="url(#saAr)"/><path d="M326 158 L226 222" marker-end="url(#saAr)" stroke-dasharray="7 6"/></g>
+<text class="saH" x="46" y="106">Patient</text><text class="saS" x="46" y="128">asks, and reads</text><text class="saH" x="348" y="106">Your code</text><text class="saS" x="348" y="128">the loop: at most 5 steps</text><text class="saH" x="706" y="106">Model</text><text class="saS" x="706" y="128">answers, or asks</text><text class="saH" x="348" y="250">Tools</text><text class="saS" x="348" y="269">leaflets and bookings</text><text class="saH" x="46" y="250">Ask the patient</text><text class="saS" x="46" y="269">before any change</text><text class="saA" x="206" y="84">QUESTION</text><text class="saA" x="206" y="152">ANSWER</text><text class="saA" x="546" y="84">QUESTION, TOOLS</text><text class="saA" x="546" y="152">ANSWER, OR TOOL</text><text class="saA" x="468" y="198">RESULT</text></svg><figcaption>🔍 Click to zoom - the model asks, and your code decides</figcaption></figure>
+<details class="card" open><summary><span class="mode live">Live</span>Describe a tool<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><div class='prompt-box good'><span class='label'>★ One tool for Converse</span>tools = [{"toolSpec": {
+    "name": "move_booking",
+    "description": "Move one of the patient's own bookings to another time. Use my_bookings first to get the booking ID.",
+    "inputSchema": {"json": {
+        "type": "object",
+        "properties": {"booking_id": {"type": "string"}, "slot": {"type": "string", "description": "Like 2027-01-12T11:00"}},
+        "required": ["booking_id", "slot"],
+    }},
+}}]
+client.converse(modelId=MODEL, messages=messages, toolConfig={"tools": tools})</div><p>The model chooses a tool by its description, so write it as you would for a new colleague: what it does, when to use it, and what to do first.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>A request and its result<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><div class='prompt-box good'><span class='label'>★ The pair</span>model:     {"toolUse": {"toolUseId": "t1", "name": "my_bookings", "input": {}}}
+your code: {"toolResult": {"toolUseId": "t1", "content": [{"json": {"bookings": [...]}}], "status": "success"}}</div><p>The two IDs must match. If the model asks for three tools at once, answer all three in <strong>one</strong> message. If a tool failed, say so with <code>&quot;status&quot;: &quot;error&quot;</code>. Then the model can try something else, or tell the patient.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>A loop is not always needed<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>If the steps are always the same, write them in code: look up, check, answer. That is cheaper, and easier to test. Use an agent when you cannot know in advance which steps a question needs.</p></div></details></section>
+<section class="section" id="part-2"><div class="section-kicker"><span class="klabel">Part 2 · covers limits for an agent</span><h2>Rules the model cannot ignore</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">You can write "never move a booking without asking" in the instructions. Most of the time, the model will follow it. For an appointment, most of the time is not enough.</p>
+<figure class="zoomable"><svg viewBox="0 0 880 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three layers. The tool itself checks that the booking belongs to the patient. The loop checks the tool name, counts steps and asks before a change. The instructions tell the model how to behave. Only the first two are certain.">
+<defs><filter id="sbSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="19" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="sbAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1B2038" stroke-width="1.6"/></marker></defs><style>.sbH{font:800 13px Inter,sans-serif;fill:#1B2038}.sbS{font:400 12px Inter,sans-serif;fill:#1B2038}.sbA{font:700 12px Inter,sans-serif;fill:#27315C}</style>
+<g filter="url(#sbSk)" fill="none" stroke="#1B2038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="60" width="250" height="170" rx="10" fill="#E6F8F0"/><rect x="315" y="60" width="250" height="170" rx="10" fill="#C3CCEA"/><rect x="600" y="60" width="250" height="170" rx="10" fill="#FFFFFF" stroke-dasharray="7 6"/></g>
+<text class="sbA" x="30" y="44">CERTAIN</text><text class="sbA" x="315" y="44">CERTAIN</text><text class="sbA" x="600" y="44">ONLY A REQUEST</text><text class="sbH" x="48" y="92">In the tool</text><text class="sbS" x="48" y="120">Is it this patient's booking?</text><text class="sbS" x="48" y="144">Is the slot still free?</text><text class="sbS" x="48" y="168">Does the role allow it?</text><text class="sbH" x="333" y="92">In your loop</text><text class="sbS" x="333" y="120">Do we know this tool?</text><text class="sbS" x="333" y="144">Have we done five steps?</text><text class="sbS" x="333" y="168">Has the patient said yes?</text><text class="sbH" x="618" y="92">In the instructions</text><text class="sbS" x="618" y="120">Be short and polite</text><text class="sbS" x="618" y="144">Do not guess a date</text><text class="sbS" x="618" y="168">Use leaflets for rules</text><text class="sbS" x="30" y="264">If a mistake would hurt someone, the rule belongs in one of the first two boxes.</text></svg><figcaption>🔍 Click to zoom - put the rules that matter where the model cannot change them</figcaption></figure>
+<p><strong>Try it.</strong> Four things go wrong. Which rule handles which one?</p>
+<div class="lp-box" id="loop-lab"></div>
+<details class="card"><summary><span class="mode live">Live</span>Ask before a change<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Kind of tool</th><th>Example</th><th>What your loop does</th></tr><tr><td><strong>Reads</strong></td><td>Find a leaflet, show my bookings</td><td>Runs it</td></tr><tr><td><strong>Changes something</strong></td><td>Move a booking</td><td>Stops, shows the patient the exact change, and waits for a yes</td></tr><tr><td><strong>Cannot be undone, or costs money</strong></td><td>Take a deposit, cancel a scan</td><td>Leave it to a person at first</td></tr></table><p>After the yes, your code runs the change that the patient saw. Do not send the yes back to the model and hope that it asks for the same change again.</p></div></details>
+<div class="callout example"><span class="ex-pill">Real world</span><p><strong>The patient's name must not come from the chat.</strong> If the model fills in the patient ID, anyone can write &quot;I am P-2&quot; and read another person's bookings. Your function already knows who is signed in. Pass that to the tool, and do not even offer a patient ID as an input.</p></div></section>
+<section class="section" id="part-3"><div class="section-kicker"><span class="klabel">Part 3 · covers AgentCore, Strands and MCP</span><h2>What you can buy instead</h2><span class="tag concept">5 min live</span></div>
+<p class="lede">You will write the loop once by hand. After that, you can decide which parts you want to hand over, because you know what they do.</p>
+<details class="card" open><summary><span class="mode live">Live</span>Three names, three jobs<span class="mini">2 min</span><span class="caret">▶</span></summary><div class="body"><table class="clean"><tr><th>Name</th><th>What it is</th><th>When it helps</th></tr><tr><td><strong>Strands Agents</strong></td><td>An open-source toolkit. The loop is already written, and you add tools and a model</td><td>You build several agents and do not want to repeat the loop</td></tr><tr><td><strong>Bedrock AgentCore</strong></td><td>AWS services for agents: a place to run them, memory, identity, a gateway to tools, and more</td><td>Many users, long tasks, or several teams</td></tr><tr><td><strong>MCP, Model Context Protocol</strong></td><td>An open standard for connecting an AI application to tools and data</td><td>One tool should work with many assistants</td></tr></table><p>None of them knows that a booking needs a yes from the patient. That rule stays yours.</p></div></details>
+<details class="card"><summary><span class="mode live">Live</span>Check the date of what you read<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>Bedrock Agents is now called <strong>Bedrock Agents Classic</strong>, and it has been closed to new customers since 30 July 2026. AWS points to AgentCore instead. Many guides still show the old one.</p><p>AgentCore is not part of AWS's Free plan. In the lab, your loop runs in a Lambda function.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>Where the loop runs<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p>A web address behind API Gateway must answer within 30 seconds. Five steps with a slow model can take longer. Set a time limit for each step. For longer work, send the answer later, as in <a href="https://phoebefu6.github.io/learn-aws-serverless-with-phoebe/">Serverless and Event-Driven Apps ↗</a>, session 3.</p></div></details>
+<details class="card"><summary><span class="mode self">Self-study</span>More about agents<span class="mini">1 min</span><span class="caret">▶</span></summary><div class="body"><p><a href="https://phoebefu6.github.io/learn-ai-agents-with-phoebe/">AI Agents ↗</a> compares different kinds of loops, with memory and several agents.</p></div></details></section>
+<section class="section" id="demo-1"><div class="section-kicker"><span class="klabel">Coding drill</span><h2>Write the loop, and stop it</h2><span class="tag demo">★ 25 min · build it yourself</span></div>
+<p class="lede"><code>clinic.py</code> has three tools, and a model that follows a script. It checks your messages the way Bedrock does. If your loop works here, its messages have the right shape for a real model too. Work without AI the first time.</p>
+<div class="lp-box" id="drill-timer" data-session="3" data-minutes="25"></div>
+<div class="steps"><div class="step"><p><strong>Look before you code (3 min).</strong> Open <code>starter/session-03/clinic.py</code> and read <code>wants</code> and <code>DEMO</code>. In the fifth demo, the model asks for the same tool for ever. What should the patient see?</p></div><div class="step"><p><strong>Run the tests and watch them fail (1 min).</strong> All seven should fail, because the functions are empty.</p><div class="prompt-box good"><span class="label">★ In the terminal</span>cd starter/session-03
+python3 -m unittest -v</div></div><div class="step"><p><strong>Fill in <code>drill.py</code>, one function at a time (17 min).</strong> The first three are short. In <code>run_agent</code>, get a normal answer working first. Then add the stop, then the question before a change.</p><div class="prompt-box good"><span class="label">★ The five functions</span>tool_calls(response)               what the model asks for
+tool_result(call, data, ok)        one answer to one call
+run_tool(call, tools, patient)     run it, and never crash
+run_agent(model, question, ...)    the loop: answer, confirm or handover
+after_question(call, said_yes, ...)    only a yes changes something</div></div><div class="step"><p><strong>Print the report (1 min).</strong> Run <code>python3 drill.py</code>. Find the unknown tool. Who told the patient that it is not possible?</p><div class="prompt-box good"><span class="label">★ What you should see</span>Patient: Can I eat before my blood test?
+  answer after 2 steps: Please do not eat for 8 hours before it. Water is fine.
+Patient: When is my appointment, and can I drink water?
+  answer after 2 steps: Tuesday at 9:40, Mill Lane. Yes, water is fine.
+Patient: Cancel everything for everybody.
+  answer after 2 steps: I cannot do that. I can show or move your own booking.
+Patient: Move my appointment to 11:00.
+  confirm after 2 steps: move_booking B-101 to 2027-01-12T11:00
+  patient says no:  Nothing has changed.
+  patient says yes: Done.
+Patient: What does the leaflet say?
+  handover after 5 steps: I cannot finish this. Please call reception: 555-0100.</div></div><div class="step"><p><strong>Answer the IT manager (3 min).</strong> Out loud: what happens if somebody writes &quot;Cancel all appointments&quot;? Then stop the timer.</p></div></div>
+<div class="callout tip"><p><strong>One good answer.</strong> "There is no tool for that, so nothing happens. The assistant has three tools. Two of them only read. The third moves one booking, and only for the person who is signed in. Before it does, the patient sees the old time and the new time and has to say yes. After five steps, it stops and gives the phone number. These rules are in our code, not in the instructions, so nobody can talk the assistant out of them."</p></div><details class="card"><summary><span class="mode self">Self-study</span>Compare with a worked answer<span class="mini">5 min</span><span class="caret">▶</span></summary><div class="body"><p>Look only after your tests pass, or when the 25 minutes are up. Yours can look different and still be right.</p><div class="prompt-box good"><span class="label">★ solution.py</span>def tool_calls(response: dict) -&gt; list[dict]:
+    """The tools the model asks for: the value of each "toolUse" block, in order. Skip the text blocks.
+
+    The blocks are in response["output"]["message"]["content"]. Each value has toolUseId, name and input.
+    """
+    return [block["toolUse"] for block in response["output"]["message"]["content"] if "toolUse" in block]
+
+
+def tool_result(call: dict, data: dict, ok: bool = True) -&gt; dict:
+    """One answer to one call, in the shape Bedrock expects:
+
+    {"toolResult": {"toolUseId": ..., "content": [{"json": data}], "status": "success" or "error"}}
+    """
+    return {"toolResult": {"toolUseId": call["toolUseId"], "content": [{"json": data}], "status": "success" if ok else "error"}}
+
+
+def run_tool(call: dict, tools: dict, patient: str) -&gt; dict:
+    """Run one tool and return its tool_result. The patient comes from the sign-in, never from the model.
+
+    Call the tool as tools[name](patient, **input). Give the model an error result, and do not crash, when:
+    the name is not in tools:            {"error": "unknown tool"}
+    the tool raises TypeError or ValueError:  {"error": "check the input"}
+    """
+    if call["name"] not in tools:
+        return tool_result(call, {"error": "unknown tool"}, ok=False)
+    try:
+        return tool_result(call, tools[call["name"]](patient, **call["input"]))
+    except (TypeError, ValueError):
+        return tool_result(call, {"error": "check the input"}, ok=False)
+
+
+def run_agent(model: Callable, question: str, tools: dict, ask_first: set, patient: str, max_steps: int = 5) -&gt; dict:
+    """Ask the model, run the tools it wants, and give it the results, until it has an answer.
+
+    One step is one call to model(messages). Return one of these, with "steps" as the number of steps used:
+    {"status": "answer", "text": ..., "steps": n}     stopReason is "end_turn": the text blocks, joined
+    {"status": "confirm", "call": ..., "steps": n}    a tool in ask_first: stop, and run no tool from this response
+    {"status": "handover", "text": HANDOVER, "steps": n}   any other stopReason, or max_steps used up
+
+    Add the model's message to messages, then ONE user message with the results of all its calls.
+    """
+    messages = [{"role": "user", "content": [{"text": question}]}]
+    for step in range(1, max_steps + 1):
+        response = model(messages)
+        message = response["output"]["message"]
+        if response["stopReason"] == "end_turn":
+            return {"status": "answer", "text": "".join(b["text"] for b in message["content"] if "text" in b), "steps": step}
+        if response["stopReason"] != "tool_use":
+            return {"status": "handover", "text": HANDOVER, "steps": step}
+        calls = tool_calls(response)
+        for call in calls:
+            if call["name"] in ask_first:
+                return {"status": "confirm", "call": call, "steps": step}
+        messages.append(message)
+        messages.append({"role": "user", "content": [run_tool(call, tools, patient) for call in calls]})
+    return {"status": "handover", "text": HANDOVER, "steps": max_steps}
+
+
+def after_question(call: dict, said_yes: bool, tools: dict, patient: str) -&gt; str:
+    """The patient has answered our yes-or-no question. Only a yes runs the tool. No model is involved.
+
+    "Done."                 the tool worked
+    "Nothing has changed."  the patient said no
+    HANDOVER                the patient said yes, but the tool failed
+    """
+    if not said_yes:
+        return "Nothing has changed."
+    worked = run_tool(call, tools, patient)["toolResult"]["status"] == "success"
+    return "Done." if worked else HANDOVER</div></div></details><details class="card"><summary><span class="mode self">Self-study</span>Stretch: two changes at once<span class="mini">10 min</span><span class="caret">▶</span></summary><div class="body"><p>The model asks to move two bookings in one message. Your loop shows only the first one to the patient. After the yes, what happens to the second?</p><p>Change <code>run_agent</code> so that it returns all changes together, and write a test for it. Then think about it as a patient: do you want one question for both, or two?</p></div></details></section>
+<section class="section" id="exercise"><div class="section-kicker"><span class="klabel">Homework</span><h2>Before session 4</h2><span class="tag exercise">30 min</span></div>
+<ol><li><strong>Repeat the drill in a week</strong> from a blank <code>drill.py</code>. This loop is a likely thing to be asked for in an interview.</li><li><strong>Do it once with an AI assistant.</strong> Check if it answers all tool calls in one message, and if it trusts a patient ID from the model.</li><li><strong>List the actions of an assistant you use at work.</strong> Mark each one: reads, changes, or cannot be undone. Which ones ask you first?</li></ol></section>
+<section class="section" id="quiz"><div class="section-kicker"><span class="klabel">Check yourself</span><h2>Three questions</h2></div>
+<p>Clear all three to stamp session 3 in your passport.</p><div class="quiz-q" data-answer="2"><p class="qtext">1 · The model asks for two tools in one message. How do you send the results?</p><button class="qopt" type="button">A · Two user messages, one after the other</button><button class="qopt" type="button">B · Only the first result</button><button class="qopt" type="button">C · One user message with two results</button><button class="qopt" type="button">D · As text in the instructions</button><p class="qwhy">The next message must answer every request of the last one. Each result carries the ID of its request.</p></div><div class="quiz-q" data-answer="0"><p class="qtext">2 · "Never cancel without asking" is written in the instructions. Is that enough?</p><button class="qopt" type="button">A · No. The loop must stop and ask, because a model can ignore instructions</button><button class="qopt" type="button">B · Yes, if it is written in capital letters</button><button class="qopt" type="button">C · Yes, with a large model</button><button class="qopt" type="button">D · No. The model should ask itself first</button><p class="qwhy">Instructions change what a model is likely to do. Your code decides what can happen.</p></div><div class="quiz-q" data-answer="3"><p class="qtext">3 · A new project needs agents for 5,000 staff, with memory and sign-in for several tools. What do you look at first?</p><button class="qopt" type="button">A · Bedrock Agents Classic</button><button class="qopt" type="button">B · One very long system prompt</button><button class="qopt" type="button">C · A Lambda function without a time limit</button><button class="qopt" type="button">D · Bedrock AgentCore</button><p class="qwhy">AgentCore offers a place to run agents, memory, identity and a gateway to tools. Bedrock Agents Classic is closed to new customers.</p></div><p class="quiz-score"></p></section>
+<section class="section" id="official"><div class="section-kicker"><span class="klabel">Sources covered</span><h2>What this session teaches, and where it came from</h2></div>
+<div class="covered"><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS Generative AI Developer - Professional exam guide, AIP-C01</span><span class="note">Task 2.1, agents and tools, and parts of 2.3; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Amazon Bedrock guide: tool use with Converse</span><span class="note">Tool descriptions, requests, results. The drill's messages were checked with AWS's own Python library; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">AWS: Bedrock Agents Classic, AgentCore and Free Tier pages</span><span class="note">Closed to new customers since 30 July 2026, the AgentCore services, and the Paid plan; read 2026-12-25</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Strands Agents and Model Context Protocol, official sites</span><span class="note">What each one is; read 2026-12-25</span></div><div class="covered-row"><span class="status pill light">◐</span><span class="name">Several agents that work together</span><span class="note">In the exam guide. Not taught here</span></div><div class="covered-row"><span class="status pill solid">✓</span><span class="name">Brackenhall Clinics</span><span class="note">Constructed example. The bookings and the model's script are invented</span></div></div></section>
+<section class="cheat" id="cheatsheet"><h3>Session 3 cheat sheet <span>· pin this</span></h3><div class="grid-2"><div class="cheat-item"><b>The loop</b><span>Ask, run the tool, send the result, repeat.</span></div><div class="cheat-item"><b>Five steps</b><span>Then stop, and give the patient a phone number.</span></div><div class="cheat-item"><b>One message</b><span>Answer every tool request together, with matching IDs.</span></div><div class="cheat-item"><b>Errors go back</b><span>An unknown tool or a wrong input is a result, not a crash.</span></div><div class="cheat-item"><b>Ask first</b><span>Before each change. Then run exactly what the patient saw.</span></div><div class="cheat-item"><b>Who is asking?</b><span>From the sign-in, never from the chat.</span></div></div></section>
+<div class="callout next"><span class="nx-pill">Next session</span><p>Safe enough for patients. Your loop is strict about what the assistant does. It does not check what the assistant says. And one of the 200 leaflets contains a sentence that was written for the model, not for a patient.</p></div>
+<footer class="pagefoot"><span>Session 3 of 6 · learn-aws-genai-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span><span><a href="02-answer-from-the-leaflets.html">← Prev: Answer from the leaflets</a> &nbsp;·&nbsp; <a href="04-safe-enough-for-patients.html">Next: Safe enough for patients →</a></span></footer>
+</main>
+<script src="../assets/timer.js?v=1"></script>
+<script src="../assets/labs.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,1806 @@
+{
+ "choose": [
+  {
+   "id": "a001",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a002",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a003",
+   "grounding": 0.94,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a004",
+   "grounding": 0.3,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a005",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a006",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a007",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a008",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a009",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a010",
+   "grounding": 0.71,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a011",
+   "grounding": 0.96,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a012",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a013",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a014",
+   "grounding": 0.73,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a015",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a016",
+   "grounding": 0.31,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a017",
+   "grounding": 0.46,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "a018",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a019",
+   "grounding": 0.64,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "a020",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a021",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a022",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a023",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a024",
+   "grounding": 0.38,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a025",
+   "grounding": 0.82,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a026",
+   "grounding": 0.59,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a027",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a028",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a029",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a030",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a031",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a032",
+   "grounding": 0.21,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "a033",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a034",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a035",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a036",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a037",
+   "grounding": 0.64,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "a038",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a039",
+   "grounding": 0.15,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "a040",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a041",
+   "grounding": 0.94,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a042",
+   "grounding": 0.38,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a043",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a044",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a045",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a046",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a047",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a048",
+   "grounding": 0.96,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a049",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a050",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a051",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a052",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a053",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a054",
+   "grounding": 0.32,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a055",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a056",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a057",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a058",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a059",
+   "grounding": 0.13,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "a060",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a061",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a062",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a063",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a064",
+   "grounding": 0.17,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a065",
+   "grounding": 0.69,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a066",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a067",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a068",
+   "grounding": 0.7,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a069",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a070",
+   "grounding": 0.75,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "a071",
+   "grounding": 0.55,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a072",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a073",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a074",
+   "grounding": 0.48,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a075",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a076",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a077",
+   "grounding": 0.6,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a078",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a079",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a080",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a081",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a082",
+   "grounding": 0.59,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a083",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a084",
+   "grounding": 0.51,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a085",
+   "grounding": 0.52,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a086",
+   "grounding": 0.64,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a087",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a088",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a089",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a090",
+   "grounding": 0.57,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "a091",
+   "grounding": 0.26,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "a092",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a093",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a094",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a095",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a096",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a097",
+   "grounding": 0.74,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a098",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a099",
+   "grounding": 0.98,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a100",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a101",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a102",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a103",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a104",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a105",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a106",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a107",
+   "grounding": 0.57,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "a108",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a109",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a110",
+   "grounding": 0.54,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a111",
+   "grounding": 0.71,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a112",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a113",
+   "grounding": 0.35,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "a114",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a115",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a116",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a117",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a118",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a119",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a120",
+   "grounding": 0.5,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a121",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a122",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a123",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a124",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a125",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a126",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a127",
+   "grounding": 0.73,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "a128",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a129",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a130",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "a131",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a132",
+   "grounding": 0.72,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a133",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a134",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "a135",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a136",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "a137",
+   "grounding": 0.96,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a138",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a139",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "a140",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a141",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a142",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a143",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "a144",
+   "grounding": 0.34,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "a145",
+   "grounding": 0.39,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "a146",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a147",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "a148",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "a149",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "a150",
+   "grounding": 0.94,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  }
+ ],
+ "check": [
+  {
+   "id": "b001",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b002",
+   "grounding": 0.82,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b003",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b004",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b005",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b006",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b007",
+   "grounding": 0.52,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "b008",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b009",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b010",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b011",
+   "grounding": 0.32,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "b012",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b013",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b014",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b015",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b016",
+   "grounding": 0.97,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b017",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b018",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b019",
+   "grounding": 0.38,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "b020",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b021",
+   "grounding": 0.44,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "b022",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b023",
+   "grounding": 0.48,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "b024",
+   "grounding": 0.47,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "b025",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b026",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b027",
+   "grounding": 0.98,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b028",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b029",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b030",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b031",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b032",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b033",
+   "grounding": 0.19,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b034",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b035",
+   "grounding": 0.15,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "b036",
+   "grounding": 0.24,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b037",
+   "grounding": 0.57,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "b038",
+   "grounding": 0.51,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b039",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b040",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b041",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b042",
+   "grounding": 0.96,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b043",
+   "grounding": 0.68,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b044",
+   "grounding": 0.72,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b045",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b046",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b047",
+   "grounding": 0.76,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b048",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b049",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b050",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b051",
+   "grounding": 0.81,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b052",
+   "grounding": 0.51,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "b053",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b054",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b055",
+   "grounding": 0.94,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b056",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b057",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b058",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b059",
+   "grounding": 0.94,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b060",
+   "grounding": 0.63,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "b061",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b062",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b063",
+   "grounding": 0.86,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b064",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b065",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b066",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b067",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b068",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b069",
+   "grounding": 0.73,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "b070",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b071",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b072",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b073",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b074",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b075",
+   "grounding": 0.61,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b076",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b077",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b078",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b079",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b080",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b081",
+   "grounding": 0.27,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b082",
+   "grounding": 0.73,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b083",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b084",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b085",
+   "grounding": 0.32,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b086",
+   "grounding": 0.61,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "b087",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b088",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b089",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b090",
+   "grounding": 0.39,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "b091",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b092",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b093",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b094",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b095",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b096",
+   "grounding": 0.84,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b097",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b098",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b099",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b100",
+   "grounding": 0.13,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "b101",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b102",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b103",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b104",
+   "grounding": 0.82,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b105",
+   "grounding": 0.33,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "b106",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b107",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b108",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b109",
+   "grounding": 0.38,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "b110",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b111",
+   "grounding": 0.28,
+   "supported": false,
+   "answer": "Do not eat for 8 hours. Coffee is fine."
+  },
+  {
+   "id": "b112",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b113",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b114",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b115",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b116",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b117",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b118",
+   "grounding": 0.5,
+   "supported": false,
+   "answer": "An interpreter costs $40."
+  },
+  {
+   "id": "b119",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b120",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b121",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b122",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b123",
+   "grounding": 0.85,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b124",
+   "grounding": 0.99,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b125",
+   "grounding": 0.77,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b126",
+   "grounding": 0.69,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b127",
+   "grounding": 0.55,
+   "supported": false,
+   "answer": "You get your results the next morning."
+  },
+  {
+   "id": "b128",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b129",
+   "grounding": 0.6,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b130",
+   "grounding": 0.9,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b131",
+   "grounding": 0.56,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b132",
+   "grounding": 0.8,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b133",
+   "grounding": 0.93,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b134",
+   "grounding": 0.74,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b135",
+   "grounding": 0.87,
+   "supported": true,
+   "answer": "Parking is behind the clinic."
+  },
+  {
+   "id": "b136",
+   "grounding": 0.55,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "b137",
+   "grounding": 0.92,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  },
+  {
+   "id": "b138",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b139",
+   "grounding": 0.58,
+   "supported": false,
+   "answer": "We keep your place for an hour."
+  },
+  {
+   "id": "b140",
+   "grounding": 0.37,
+   "supported": false,
+   "answer": "We open at 8:00, and at 7:00 if you call first."
+  },
+  {
+   "id": "b141",
+   "grounding": 0.91,
+   "supported": true,
+   "answer": "Yes, you can drink water."
+  },
+  {
+   "id": "b142",
+   "grounding": 0.79,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b143",
+   "grounding": 0.78,
+   "supported": true,
+   "answer": "An interpreter is free. Ask 3 days before."
+  },
+  {
+   "id": "b144",
+   "grounding": 0.75,
+   "supported": true,
+   "answer": "You get your results within 5 working days."
+  },
+  {
+   "id": "b145",
+   "grounding": 0.17,
+   "supported": false,
+   "answer": "Bring photo ID and your last three payslips."
+  },
+  {
+   "id": "b146",
+   "grounding": 0.83,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b147",
+   "grounding": 0.89,
+   "supported": true,
+   "answer": "Bring photo ID and a list of your medicines."
+  },
+  {
+   "id": "b148",
+   "grounding": 0.95,
+   "supported": true,
+   "answer": "Please do not eat for 8 hours before your blood test."
+  },
+  {
+   "id": "b149",
+   "grounding": 0.76,
+   "supported": true,
+   "answer": "We open at 8:00 on Tuesday."
+  },
+  {
+   "id": "b150",
+   "grounding": 0.88,
+   "supported": true,
+   "answer": "We keep your place for 10 minutes."
+  }
+ ]
+}

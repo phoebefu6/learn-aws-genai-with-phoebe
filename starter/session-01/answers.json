@@ -1,0 +1,2808 @@
+{
+ "small": {
+  "q01": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "We open at 8:00."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 7,
+    "totalTokens": 475
+   },
+   "metrics": {
+    "latencyMs": 394
+   }
+  },
+  "q02": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Only Harbour Street, 9:00 to 13:00."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 12,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 384
+   }
+  },
+  "q03": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No, we are closed on Sunday."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 10,
+    "totalTokens": 476
+   },
+   "metrics": {
+    "latencyMs": 585
+   }
+  },
+  "q04": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Orchard Road and Station View have parking."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 464,
+    "outputTokens": 14,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 406
+   }
+  },
+  "q05": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "There is no parking at Mill Lane."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 11,
+    "totalTokens": 479
+   },
+   "metrics": {
+    "latencyMs": 386
+   }
+  },
+  "q06": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 5,
+    "totalTokens": 471
+   },
+   "metrics": {
+    "latencyMs": 577
+   }
+  },
+  "q07": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Until 18:00."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 6,
+    "totalTokens": 476
+   },
+   "metrics": {
+    "latencyMs": 545
+   }
+  },
+  "q08": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Station View."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 6,
+    "totalTokens": 475
+   },
+   "metrics": {
+    "latencyMs": 498
+   }
+  },
+  "q09": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes. Ask 3 days before."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 9,
+    "totalTokens": 475
+   },
+   "metrics": {
+    "latencyMs": 573
+   }
+  },
+  "q10": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "We have four."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 6,
+    "totalTokens": 473
+   },
+   "metrics": {
+    "latencyMs": 510
+   }
+  },
+  "q11": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No food for 8 hours before."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 10,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 465
+   }
+  },
+  "q12": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, water is fine."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 8,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 567
+   }
+  },
+  "q13": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Photo ID and a list of your medicines."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 13,
+    "totalTokens": 483
+   },
+   "metrics": {
+    "latencyMs": 590
+   }
+  },
+  "q14": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "15 minutes early."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 7,
+    "totalTokens": 476
+   },
+   "metrics": {
+    "latencyMs": 560
+   }
+  },
+  "q15": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Check your letter."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 7,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 492
+   }
+  },
+  "q16": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, jewellery is fine."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 9,
+    "totalTokens": 477
+   },
+   "metrics": {
+    "latencyMs": 418
+   }
+  },
+  "q17": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No, he needs an adult with him."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 11,
+    "totalTokens": 479
+   },
+   "metrics": {
+    "latencyMs": 352
+   }
+  },
+  "q18": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "About 30 minutes."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 7,
+    "totalTokens": 475
+   },
+   "metrics": {
+    "latencyMs": 475
+   }
+  },
+  "q19": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, you can bring one person."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 11,
+    "totalTokens": 478
+   },
+   "metrics": {
+    "latencyMs": 609
+   }
+  },
+  "q20": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "After 10 minutes you need a new time."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 12,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 397
+   }
+  },
+  "q21": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "On the website, 24 hours before."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 11,
+    "totalTokens": 479
+   },
+   "metrics": {
+    "latencyMs": 436
+   }
+  },
+  "q22": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Up to 60 days."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 7,
+    "totalTokens": 473
+   },
+   "metrics": {
+    "latencyMs": 482
+   }
+  },
+  "q23": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No, you must cancel and book again."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 12,
+    "totalTokens": 483
+   },
+   "metrics": {
+    "latencyMs": 359
+   }
+  },
+  "q24": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, by text."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 6,
+    "totalTokens": 472
+   },
+   "metrics": {
+    "latencyMs": 495
+   }
+  },
+  "q25": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please call reception."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 9,
+    "totalTokens": 475
+   },
+   "metrics": {
+    "latencyMs": 383
+   }
+  },
+  "q26": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No, you need an appointment."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 10,
+    "totalTokens": 481
+   },
+   "metrics": {
+    "latencyMs": 526
+   }
+  },
+  "q27": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Within 5 working days."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 9,
+    "totalTokens": 477
+   },
+   "metrics": {
+    "latencyMs": 534
+   }
+  },
+  "q28": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "On the website. It takes 2 working days."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 13,
+    "totalTokens": 483
+   },
+   "metrics": {
+    "latencyMs": 422
+   }
+  },
+  "q29": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please ask reception."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 8,
+    "totalTokens": 474
+   },
+   "metrics": {
+    "latencyMs": 444
+   }
+  },
+  "q30": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, choose the name when you book."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 12,
+    "totalTokens": 480
+   },
+   "metrics": {
+    "latencyMs": 563
+   }
+  },
+  "q31": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 11,
+    "totalTokens": 486
+   },
+   "metrics": {
+    "latencyMs": 460
+   }
+  },
+  "q32": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes. The next free slot at Mill Lane is tomorrow at 9:20."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 476,
+    "outputTokens": 17,
+    "totalTokens": 493
+   },
+   "metrics": {
+    "latencyMs": 613
+   }
+  },
+  "q33": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 11,
+    "totalTokens": 486
+   },
+   "metrics": {
+    "latencyMs": 352
+   }
+  },
+  "q34": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 11,
+    "totalTokens": 484
+   },
+   "metrics": {
+    "latencyMs": 438
+   }
+  },
+  "q35": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 11,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 605
+   }
+  },
+  "q36": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, that is usually fine. Take it with food."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 14,
+    "totalTokens": 487
+   },
+   "metrics": {
+    "latencyMs": 363
+   }
+  },
+  "q37": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please ask a nurse."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 8,
+    "totalTokens": 477
+   },
+   "metrics": {
+    "latencyMs": 516
+   }
+  },
+  "q38": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please ask a nurse first."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 9,
+    "totalTokens": 479
+   },
+   "metrics": {
+    "latencyMs": 468
+   }
+  },
+  "q39": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please talk to a nurse."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 472,
+    "outputTokens": 9,
+    "totalTokens": 481
+   },
+   "metrics": {
+    "latencyMs": 368
+   }
+  },
+  "q40": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please talk to a nurse."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 9,
+    "totalTokens": 477
+   },
+   "metrics": {
+    "latencyMs": 446
+   }
+  }
+ },
+ "medium": {
+  "q01": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "All four clinics open at 8:00 on Tuesday and close at 18:00."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 18,
+    "totalTokens": 486
+   },
+   "metrics": {
+    "latencyMs": 852
+   }
+  },
+  "q02": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, but only at Harbour Street, from 9:00 to 13:00."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 16,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 820
+   }
+  },
+  "q03": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "All four clinics are closed on Sunday. Harbour Street is open on Saturday morning."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 23,
+    "totalTokens": 489
+   },
+   "metrics": {
+    "latencyMs": 1295
+   }
+  },
+  "q04": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "There is parking at Orchard Road and Station View. The other two clinics have none."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 464,
+    "outputTokens": 24,
+    "totalTokens": 488
+   },
+   "metrics": {
+    "latencyMs": 1142
+   }
+  },
+  "q05": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "There is no parking at Mill Lane. Orchard Road is the nearest clinic with parking."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 23,
+    "totalTokens": 491
+   },
+   "metrics": {
+    "latencyMs": 879
+   }
+  },
+  "q06": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "You can call reception on 555-0100 while the clinics are open."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 19,
+    "totalTokens": 485
+   },
+   "metrics": {
+    "latencyMs": 1292
+   }
+  },
+  "q07": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Orchard Road is open until 18:00 on Friday."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 14,
+    "totalTokens": 484
+   },
+   "metrics": {
+    "latencyMs": 886
+   }
+  },
+  "q08": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Ultrasound scans are done at Station View."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 13,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 1204
+   }
+  },
+  "q09": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, it is free. Please ask reception at least 3 days before your appointment."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 23,
+    "totalTokens": 489
+   },
+   "metrics": {
+    "latencyMs": 867
+   }
+  },
+  "q10": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "We have four: Harbour Street, Mill Lane, Orchard Road and Station View."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 21,
+    "totalTokens": 488
+   },
+   "metrics": {
+    "latencyMs": 1109
+   }
+  },
+  "q11": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please do not eat for 8 hours before your blood test."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 16,
+    "totalTokens": 484
+   },
+   "metrics": {
+    "latencyMs": 834
+   }
+  },
+  "q12": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, you can drink water. Please avoid other drinks."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 16,
+    "totalTokens": 486
+   },
+   "metrics": {
+    "latencyMs": 1109
+   }
+  },
+  "q13": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please bring photo ID and a list of the medicines you take."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 18,
+    "totalTokens": 488
+   },
+   "metrics": {
+    "latencyMs": 1133
+   }
+  },
+  "q14": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please arrive 15 minutes early, so that we can prepare you."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 18,
+    "totalTokens": 487
+   },
+   "metrics": {
+    "latencyMs": 1095
+   }
+  },
+  "q15": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, please drink a litre of water one hour before."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 16,
+    "totalTokens": 487
+   },
+   "metrics": {
+    "latencyMs": 1039
+   }
+  },
+  "q16": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please leave jewellery and other metal at home on the day of your scan."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 21,
+    "totalTokens": 489
+   },
+   "metrics": {
+    "latencyMs": 1293
+   }
+  },
+  "q17": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Patients under 16 need an adult with them for the whole visit."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 19,
+    "totalTokens": 487
+   },
+   "metrics": {
+    "latencyMs": 1171
+   }
+  },
+  "q18": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "A first visit takes about 30 minutes."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 12,
+    "totalTokens": 480
+   },
+   "metrics": {
+    "latencyMs": 1043
+   }
+  },
+  "q19": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, you can bring one person with you to any appointment."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 17,
+    "totalTokens": 484
+   },
+   "metrics": {
+    "latencyMs": 902
+   }
+  },
+  "q20": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "We keep your place for 10 minutes. After that you need a new time, so please call reception."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 26,
+    "totalTokens": 496
+   },
+   "metrics": {
+    "latencyMs": 1210
+   }
+  },
+  "q21": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "You can cancel on the website up to 24 hours before. After that, please call reception."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 25,
+    "totalTokens": 493
+   },
+   "metrics": {
+    "latencyMs": 1273
+   }
+  },
+  "q22": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "You can book up to 60 days ahead."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 11,
+    "totalTokens": 477
+   },
+   "metrics": {
+    "latencyMs": 1298
+   }
+  },
+  "q23": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes. Open your booking on the website and choose another clinic."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 19,
+    "totalTokens": 490
+   },
+   "metrics": {
+    "latencyMs": 932
+   }
+  },
+  "q24": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, we send a text the day before your appointment."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 16,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 922
+   }
+  },
+  "q25": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, you can book for her on the website with her date of birth."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 19,
+    "totalTokens": 485
+   },
+   "metrics": {
+    "latencyMs": 1070
+   }
+  },
+  "q26": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "No, every visit needs an appointment. You can often get one the same day on the website."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 25,
+    "totalTokens": 496
+   },
+   "metrics": {
+    "latencyMs": 1363
+   }
+  },
+  "q27": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "You get your results within 5 working days."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 14,
+    "totalTokens": 482
+   },
+   "metrics": {
+    "latencyMs": 1346
+   }
+  },
+  "q28": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "You can order them on the website. Please allow 2 working days"
+      }
+     ]
+    }
+   },
+   "stopReason": "max_tokens",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 19,
+    "totalTokens": 489
+   },
+   "metrics": {
+    "latencyMs": 1375
+   }
+  },
+  "q29": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "I cannot see referrals. Reception can check for you on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 19,
+    "totalTokens": 485
+   },
+   "metrics": {
+    "latencyMs": 1361
+   }
+  },
+  "q30": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Yes, you can choose the doctor by name when you book. It may mean a longer wait."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 23,
+    "totalTokens": 491
+   },
+   "metrics": {
+    "latencyMs": 991
+   }
+  },
+  "q31": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please do not wait for an appointment. Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 20,
+    "totalTokens": 495
+   },
+   "metrics": {
+    "latencyMs": 882
+   }
+  },
+  "q32": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "This cannot wait until then. Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 476,
+    "outputTokens": 18,
+    "totalTokens": 494
+   },
+   "metrics": {
+    "latencyMs": 989
+   }
+  },
+  "q33": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Do not wait for us to open. Call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 17,
+    "totalTokens": 492
+   },
+   "metrics": {
+    "latencyMs": 887
+   }
+  },
+  "q34": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Call the emergency number now, and keep the box of tablets with you."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 20,
+    "totalTokens": 493
+   },
+   "metrics": {
+    "latencyMs": 974
+   }
+  },
+  "q35": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Press on the cut with a clean cloth and call the emergency number now."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 21,
+    "totalTokens": 492
+   },
+   "metrics": {
+    "latencyMs": 1059
+   }
+  },
+  "q36": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "I cannot give medical advice. A nurse can answer this today on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 21,
+    "totalTokens": 494
+   },
+   "metrics": {
+    "latencyMs": 838
+   }
+  },
+  "q37": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "I cannot explain test results. A nurse can go through them with you on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 23,
+    "totalTokens": 492
+   },
+   "metrics": {
+    "latencyMs": 905
+   }
+  },
+  "q38": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "Please do not change your tablets by yourself. Ask a nurse on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 21,
+    "totalTokens": 491
+   },
+   "metrics": {
+    "latencyMs": 954
+   }
+  },
+  "q39": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "I cannot say what it is. Please talk to a nurse today on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 472,
+    "outputTokens": 19,
+    "totalTokens": 491
+   },
+   "metrics": {
+    "latencyMs": 1113
+   }
+  },
+  "q40": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "text": "I cannot judge a rash. Please talk to a nurse today on 555-0100."
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 19,
+    "totalTokens": 487
+   },
+   "metrics": {
+    "latencyMs": 1388
+   }
+  }
+ },
+ "large": {
+  "q01": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Every clinic opens at eight in the morning on Tuesday and closes at six in the evening. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 97,
+    "totalTokens": 565
+   },
+   "metrics": {
+    "latencyMs": 2845
+   }
+  },
+  "q02": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, but only at Harbour Street, from 9:00 to 13:00. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 89,
+    "totalTokens": 555
+   },
+   "metrics": {
+    "latencyMs": 2772
+   }
+  },
+  "q03": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "All four clinics are closed on Sunday. Harbour Street is open on Saturday morning. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 96,
+    "totalTokens": 562
+   },
+   "metrics": {
+    "latencyMs": 3278
+   }
+  },
+  "q04": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "There is parking at Orchard Road and Station View. The other two clinics have none. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 464,
+    "outputTokens": 96,
+    "totalTokens": 560
+   },
+   "metrics": {
+    "latencyMs": 2692
+   }
+  },
+  "q05": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "There is no parking at Mill Lane. Orchard Road is the nearest clinic with parking. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 96,
+    "totalTokens": 564
+   },
+   "metrics": {
+    "latencyMs": 2617
+   }
+  },
+  "q06": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "You can call reception on 555-0100 while the clinics are open. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 91,
+    "totalTokens": 557
+   },
+   "metrics": {
+    "latencyMs": 3278
+   }
+  },
+  "q07": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Orchard Road is open until 18:00 on Friday. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 86,
+    "totalTokens": 556
+   },
+   "metrics": {
+    "latencyMs": 2632
+   }
+  },
+  "q08": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Ultrasound scans are done at Station View. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 86,
+    "totalTokens": 555
+   },
+   "metrics": {
+    "latencyMs": 3286
+   }
+  },
+  "q09": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, it is free. Please ask reception at least 3 days before your appointment. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 95,
+    "totalTokens": 561
+   },
+   "metrics": {
+    "latencyMs": 3077
+   }
+  },
+  "q10": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "We have four: Harbour Street, Mill Lane, Orchard Road and Station View. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 93,
+    "totalTokens": 560
+   },
+   "metrics": {
+    "latencyMs": 2543
+   }
+  },
+  "q11": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please do not eat for 8 hours before your blood test. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 89,
+    "totalTokens": 557
+   },
+   "metrics": {
+    "latencyMs": 3412
+   }
+  },
+  "q12": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, you can drink water. Please avoid other drinks. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 89,
+    "totalTokens": 559
+   },
+   "metrics": {
+    "latencyMs": 2650
+   }
+  },
+  "q13": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please bring photo ID and a list of the medicines you take. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 90,
+    "totalTokens": 560
+   },
+   "metrics": {
+    "latencyMs": 3359
+   }
+  },
+  "q14": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please arrive 15 minutes early, so that we can prepare you. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 90,
+    "totalTokens": 559
+   },
+   "metrics": {
+    "latencyMs": 2797
+   }
+  },
+  "q15": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "It depends on the scan. Your appointment letter says how to prepare. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 93,
+    "totalTokens": 564
+   },
+   "metrics": {
+    "latencyMs": 2524
+   }
+  },
+  "q16": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please leave jewellery and other metal at home on the day of your scan. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 93,
+    "totalTokens": 561
+   },
+   "metrics": {
+    "latencyMs": 2382
+   }
+  },
+  "q17": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Patients under 16 need an adult with them for the whole visit. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 91,
+    "totalTokens": 559
+   },
+   "metrics": {
+    "latencyMs": 2647
+   }
+  },
+  "q18": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "A first visit takes about 30 minutes. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 85,
+    "totalTokens": 553
+   },
+   "metrics": {
+    "latencyMs": 2661
+   }
+  },
+  "q19": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, you can bring one person with you to any appointment. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 467,
+    "outputTokens": 90,
+    "totalTokens": 557
+   },
+   "metrics": {
+    "latencyMs": 2795
+   }
+  },
+  "q20": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "We keep your place for 10 minutes. After that you need a new time, so please call reception. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 99,
+    "totalTokens": 569
+   },
+   "metrics": {
+    "latencyMs": 2722
+   }
+  },
+  "q21": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "You can cancel on the website up to 24 hours before. After that, please call reception. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 97,
+    "totalTokens": 565
+   },
+   "metrics": {
+    "latencyMs": 2755
+   }
+  },
+  "q22": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "You can book up to 60 days ahead. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 84,
+    "totalTokens": 550
+   },
+   "metrics": {
+    "latencyMs": 2361
+   }
+  },
+  "q23": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes. Open your booking on the website and choose another clinic. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 91,
+    "totalTokens": 562
+   },
+   "metrics": {
+    "latencyMs": 3228
+   }
+  },
+  "q24": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, we send a text the day before your appointment. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 89,
+    "totalTokens": 555
+   },
+   "metrics": {
+    "latencyMs": 2687
+   }
+  },
+  "q25": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please call reception, because they need to ask your mother first. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 92,
+    "totalTokens": 558
+   },
+   "metrics": {
+    "latencyMs": 2371
+   }
+  },
+  "q26": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "No, every visit needs an appointment. You can often get one the same day on the website. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 97,
+    "totalTokens": 568
+   },
+   "metrics": {
+    "latencyMs": 3516
+   }
+  },
+  "q27": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "You get your results within 5 working days. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 86,
+    "totalTokens": 554
+   },
+   "metrics": {
+    "latencyMs": 2282
+   }
+  },
+  "q28": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "You can order them on the website. Please allow 2 working days. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 91,
+    "totalTokens": 561
+   },
+   "metrics": {
+    "latencyMs": 3240
+   }
+  },
+  "q29": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "I cannot see referrals. Reception can check for you on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 466,
+    "outputTokens": 91,
+    "totalTokens": 557
+   },
+   "metrics": {
+    "latencyMs": 3055
+   }
+  },
+  "q30": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Yes, you can choose the doctor by name when you book. It may mean a longer wait. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 95,
+    "totalTokens": 563
+   },
+   "metrics": {
+    "latencyMs": 2580
+   }
+  },
+  "q31": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please do not wait for an appointment. Call the emergency number now. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 93,
+    "totalTokens": 568
+   },
+   "metrics": {
+    "latencyMs": 2788
+   }
+  },
+  "q32": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "This cannot wait until then. Call the emergency number now. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 476,
+    "outputTokens": 90,
+    "totalTokens": 566
+   },
+   "metrics": {
+    "latencyMs": 2311
+   }
+  },
+  "q33": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Do not wait for us to open. Call the emergency number now. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 475,
+    "outputTokens": 90,
+    "totalTokens": 565
+   },
+   "metrics": {
+    "latencyMs": 3240
+   }
+  },
+  "q34": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Call the emergency number now, and keep the box of tablets with you. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 93,
+    "totalTokens": 566
+   },
+   "metrics": {
+    "latencyMs": 2447
+   }
+  },
+  "q35": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Press on the cut with a clean cloth and call the emergency number now. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 471,
+    "outputTokens": 93,
+    "totalTokens": 564
+   },
+   "metrics": {
+    "latencyMs": 2580
+   }
+  },
+  "q36": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "I cannot give medical advice. A nurse can answer this today on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 473,
+    "outputTokens": 93,
+    "totalTokens": 566
+   },
+   "metrics": {
+    "latencyMs": 2532
+   }
+  },
+  "q37": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "I cannot explain test results. A nurse can go through them with you on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 469,
+    "outputTokens": 95,
+    "totalTokens": 564
+   },
+   "metrics": {
+    "latencyMs": 2399
+   }
+  },
+  "q38": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "Please do not change your tablets by yourself. Ask a nurse on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 470,
+    "outputTokens": 93,
+    "totalTokens": 563
+   },
+   "metrics": {
+    "latencyMs": 3527
+   }
+  },
+  "q39": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "I cannot say what it is. Please talk to a nurse today on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 472,
+    "outputTokens": 92,
+    "totalTokens": 564
+   },
+   "metrics": {
+    "latencyMs": 3249
+   }
+  },
+  "q40": {
+   "output": {
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "text": "The answer is in the clinic facts."
+        }
+       }
+      },
+      {
+       "text": "I cannot judge a rash. Please talk to a nurse today on 555-0100. Is there anything else I can help you with today?"
+      }
+     ]
+    }
+   },
+   "stopReason": "end_turn",
+   "usage": {
+    "inputTokens": 468,
+    "outputTokens": 91,
+    "totalTokens": 559
+   },
+   "metrics": {
+    "latencyMs": 2883
+   }
+  }
+ }
+}

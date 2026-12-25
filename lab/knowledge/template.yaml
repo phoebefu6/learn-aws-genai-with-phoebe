@@ -1,0 +1,73 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Optional part of the Brackenhall lab. A Bedrock Knowledge Base on S3 Vectors. Delete it when you finish.
+
+Resources:
+  Leaflets: # the leaflets and their labels
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration: { BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true }
+
+  Vectors: # the numbers that stand for their meaning
+    Type: AWS::S3Vectors::VectorBucket
+
+  Index:
+    Type: AWS::S3Vectors::Index
+    Properties:
+      VectorBucketArn: !GetAtt Vectors.VectorBucketArn
+      DataType: float32
+      Dimension: 1024
+      DistanceMetric: cosine
+      MetadataConfiguration: # long texts that nobody filters on
+        NonFilterableMetadataKeys: [AMAZON_BEDROCK_TEXT, AMAZON_BEDROCK_METADATA]
+
+  Role: # what the knowledge base may do
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: bedrock.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition: { StringEquals: { "aws:SourceAccount": !Ref AWS::AccountId } }
+      Policies:
+        - PolicyName: knowledge
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - { Effect: Allow, Action: "bedrock:InvokeModel", Resource: !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/amazon.titan-embed-text-v2:0" }
+              - { Effect: Allow, Action: "s3:ListBucket", Resource: !GetAtt Leaflets.Arn }
+              - { Effect: Allow, Action: "s3:GetObject", Resource: !Sub "${Leaflets.Arn}/*" }
+              - Effect: Allow
+                Action: ["s3vectors:PutVectors", "s3vectors:GetVectors", "s3vectors:DeleteVectors", "s3vectors:QueryVectors", "s3vectors:GetIndex"]
+                Resource: !GetAtt Index.IndexArn
+
+  Knowledge:
+    Type: AWS::Bedrock::KnowledgeBase
+    Properties:
+      Name: !Sub "${AWS::StackName}-leaflets"
+      RoleArn: !GetAtt Role.Arn
+      KnowledgeBaseConfiguration:
+        Type: VECTOR
+        VectorKnowledgeBaseConfiguration:
+          EmbeddingModelArn: !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/amazon.titan-embed-text-v2:0"
+      StorageConfiguration:
+        Type: S3_VECTORS
+        S3VectorsConfiguration: { IndexArn: !GetAtt Index.IndexArn }
+
+  Source:
+    Type: AWS::Bedrock::DataSource
+    Properties:
+      Name: leaflets
+      KnowledgeBaseId: !Ref Knowledge
+      DataDeletionPolicy: DELETE
+      DataSourceConfiguration:
+        Type: S3
+        S3Configuration: { BucketArn: !GetAtt Leaflets.Arn }
+      VectorIngestionConfiguration: # each leaflet is one short page, so do not cut it
+        ChunkingConfiguration: { ChunkingStrategy: NONE }
+
+Outputs:
+  BUCKET: { Value: !Ref Leaflets }
+  KB: { Value: !Ref Knowledge }
+  SOURCE: { Value: !GetAtt Source.DataSourceId }
